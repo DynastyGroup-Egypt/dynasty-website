@@ -177,20 +177,26 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
 .svc h3{font-size:16.5px;font-weight:500;letter-spacing:.04em;margin:auto 0 10px;line-height:1.5}
 .svc p{font-size:13px;line-height:1.95;color:rgba(244,241,234,.5);font-weight:300}
 
-/* ============ projects ============ */
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(24px,3vw,40px)}
+/* ============ selected works ============ */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(20px,2.4vw,32px)}
 .chip{padding:9px 18px;border:1px solid var(--line-l);border-radius:999px;font-size:11.5px;letter-spacing:.14em;color:var(--muted-d);transition:.35s var(--ease)}
 .chip:hover{border-color:var(--ink)}
 .chip.active{background:var(--ink);color:var(--bone);border-color:var(--ink)}
-.proj-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.8vw,26px)}
-.pcard{grid-column:span 12;position:relative;overflow:hidden;cursor:pointer}
-.pcard:nth-child(1),.pcard:nth-child(4){grid-column:span 7}
-.pcard:nth-child(1) .ph,.pcard:nth-child(4) .ph{aspect-ratio:28/15}
-.pcard:nth-child(2),.pcard:nth-child(3){grid-column:span 5}
-.pcard:nth-child(5),.pcard:nth-child(6){grid-column:span 6}
-.pcard:nth-child(5) .ph,.pcard:nth-child(6) .ph{aspect-ratio:8/5}
-.pcard.wide{grid-column:span 12!important}
-.pcard.wide .ph{aspect-ratio:21/8}
+.sw-group{border-top:1px solid var(--ink);padding-top:clamp(12px,1.5vw,18px);margin-top:clamp(20px,2.4vw,32px)}
+.sw-group:first-child{margin-top:0}
+.sw-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:clamp(6px,1vw,12px)}
+.sw-head h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-family:var(--serif);font-size:clamp(16px,1.6vw,19px);font-weight:400;letter-spacing:.08em}
+.sw-head .en{font-size:9.5px;letter-spacing:.26em;color:var(--muted);text-transform:uppercase}
+.sw-head .cnt{font-size:10px;letter-spacing:.18em;color:var(--muted);white-space:nowrap}
+html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
+.sw-list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(26px,4vw,68px)}
+.sw-item{display:grid;grid-template-columns:auto 1fr;gap:clamp(12px,1.5vw,18px);padding:clamp(11px,1.35vw,15px) 0;border-top:1px solid rgba(10,10,11,.075);transition:padding .45s var(--ease)}
+.sw-item:hover{padding-inline-start:5px}
+.sw-n{font-family:var(--serif);font-size:11px;letter-spacing:.08em;color:var(--gold);padding-top:3px}
+.sw-item h4{font-size:14px;font-weight:400;letter-spacing:.02em;line-height:1.6}
+.sw-item p{font-size:10.5px;letter-spacing:.07em;color:var(--muted);margin-top:4px}
+.sw-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,18px);margin-top:clamp(34px,4vw,54px)}
+.pcard{position:relative;overflow:hidden;cursor:pointer;margin:0}
 .pcard .ph{position:relative;overflow:hidden;aspect-ratio:4/3;background:#d9d4c9}
 .pcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
 .pcard:hover .ph img{transform:scale(1.05)}
@@ -322,7 +328,9 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
   .stat:nth-child(2){border-inline-end:0}
   .svc-grid{grid-template-columns:1fr}
   .svc{min-height:auto}
-  .pcard,.pcard:nth-child(n){grid-column:span 12}
+  .sw-list{grid-template-columns:1fr}
+  .sw-strip{grid-template-columns:1fr 1fr}
+  .sw-head{gap:10px}
   .hero-inner{grid-template-columns:1fr}
   .hero-vert{display:none}
   .cred-row{grid-template-columns:1fr;gap:4px}
@@ -351,7 +359,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
     <nav class="nav">
       <a href="#about" data-i18n="nav.about">关于</a>
       <a href="#services" data-i18n="nav.services">服务</a>
-      <a href="#projects" data-i18n="nav.projects">案例</a>
+      <a href="#projects" data-i18n="nav.projects">代表作</a>
       <a href="#craft" data-i18n="nav.craft">工艺</a>
       <a href="#credentials" data-i18n="nav.credentials">资质</a>
       <a href="#contact" data-i18n="nav.contact">联系</a>
@@ -372,7 +380,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
   <button class="close" id="mclose">✕</button>
   <a href="#about" data-i18n="nav.about">关于</a>
   <a href="#services" data-i18n="nav.services">服务</a>
-  <a href="#projects" data-i18n="nav.projects">案例</a>
+  <a href="#projects" data-i18n="nav.projects">代表作</a>
   <a href="#craft" data-i18n="nav.craft">工艺</a>
   <a href="#credentials" data-i18n="nav.credentials">资质</a>
   <a href="#contact" data-i18n="nav.contact">联系</a>
@@ -499,56 +507,162 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
   </div>
 </section>
 
-<!-- ============ PROJECTS ============ -->
+<!-- ============ SELECTED WORKS ============ -->
 <section class="section" id="projects">
   <div class="sec-head reveal">
     <div>
-      <div class="eyebrow" data-i18n="proj.eyebrow">03 — 案例</div>
-      <h2 class="sec-title" data-i18n="proj.title">设计案例</h2>
+      <div class="eyebrow" data-i18n="proj.eyebrow">03 — 代表作</div>
+      <h2 class="sec-title" data-i18n="proj.title">代表作</h2>
     </div>
-    <p class="sec-lead" data-i18n="proj.lead">办公、展陈、住宅、餐饮与家具的空间样本——每一处都由设计、工厂与现场三端共同完成。</p>
+    <p class="sec-lead" data-i18n="proj.lead">从央企总部到连锁餐饮——办公、零售、餐饮与文旅共十三个已承接项目，设计、工厂与现场一体交付。</p>
   </div>
 
   <div class="filters reveal">
     <button class="chip active" data-filter="all" data-i18n="proj.all">全部</button>
-    <button class="chip" data-filter="office" data-i18n="proj.office">办公</button>
-    <button class="chip" data-filter="retail" data-i18n="proj.retail">展陈</button>
-    <button class="chip" data-filter="res" data-i18n="proj.res">住宅</button>
-    <button class="chip" data-filter="fb" data-i18n="proj.fb">餐饮</button>
-    <button class="chip" data-filter="fur" data-i18n="proj.fur">家具</button>
+    <button class="chip" data-filter="corp" data-i18n="proj.corp">企业办公</button>
+    <button class="chip" data-filter="fnb" data-i18n="proj.fnb">餐饮零售</button>
+    <button class="chip" data-filter="hosp" data-i18n="proj.hosp">文旅娱乐</button>
   </div>
 
-  <div class="proj-grid">
-    <figure class="pcard reveal" data-cat="office">
+  <div class="sw">
+    <div class="sw-group reveal" data-cat="corp">
+      <div class="sw-head">
+        <h3><span data-t3="企业办公|Corporate Office|مكاتب الشركات">企业办公</span><span class="en">Corporate Office</span></h3>
+        <span class="cnt" dir="ltr">01 — 06</span>
+      </div>
+      <div class="sw-list">
+        <div class="sw-item">
+          <span class="sw-n">01</span>
+          <div>
+            <h4 data-t3="Sinoma CDI 开罗总部办公室|Sinoma CDI — Cairo Headquarters|سينوما CDI — المكتب الرئيسي بالقاهرة">Sinoma CDI 开罗总部办公室</h4>
+            <p data-t3="设计与装修 · 新开罗|Design &amp; fit-out · New Cairo|تصميم وتنفيذ · القاهرة الجديدة">设计与装修 · 新开罗</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">02</span>
+          <div>
+            <h4 data-t3="Sinopec 北非代表处办公室|Sinopec — North Africa Representative Office|سينوبك — مكتب شمال أفريقيا">Sinopec 北非代表处办公室</h4>
+            <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">03</span>
+          <div>
+            <h4 data-t3="中化学天辰开罗设计中心|CNCEC Tianchen — Cairo Design Centre|تيانشن CNCEC — مركز التصميم بالقاهرة">中化学天辰开罗设计中心</h4>
+            <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">04</span>
+          <div>
+            <h4 data-t3="Habib Al Mulla &amp; Partners 办公室|Habib Al Mulla &amp; Partners — Office|حبيب الملا وشركاه — مكتب">Habib Al Mulla &amp; Partners 办公室</h4>
+            <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">05</span>
+          <div>
+            <h4 data-t3="Fabby 灯具厂办公楼|Fabby Lighting — Factory Office Building|فابي للإضاءة — مبنى إداري بالمصنع">Fabby 灯具厂办公楼</h4>
+            <p data-t3="办公楼设计与装修 · 开罗|Office building design &amp; fit-out · Cairo|تصميم وتنفيذ مبنى إداري · القاهرة">办公楼设计与装修 · 开罗</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">06</span>
+          <div>
+            <h4 data-t3="埃及运河糖厂行政楼玻璃幕墙与室内装修|Canal Sugar — Curtain Wall &amp; Administration Building|سكر القناة — واجهة زجاجية ومبنى إداري">埃及运河糖厂行政楼玻璃幕墙与室内装修</h4>
+            <p data-t3="幕墙与室内 · 埃及|Curtain wall &amp; interiors · Egypt|واجهات وديكور داخلي · مصر">幕墙与室内 · 埃及</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-group reveal" data-cat="fnb">
+      <div class="sw-head">
+        <h3><span data-t3="餐饮零售|F&amp;B · Retail|مطاعم وتجزئة">餐饮零售</span><span class="en">F&amp;B · Retail</span></h3>
+        <span class="cnt" dir="ltr">07 — 09</span>
+      </div>
+      <div class="sw-list">
+        <div class="sw-item">
+          <span class="sw-n">07</span>
+          <div>
+            <h4 data-t3="云海肴中餐厅|Yun Hai Yao — Chinese Restaurant|يون هاي ياو — مطعم صيني">云海肴中餐厅</h4>
+            <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">08</span>
+          <div>
+            <h4 data-t3="东方御府中餐厅|Dongfang Yufu — Chinese Restaurant|دونغ فانغ يوي فو — مطعم صيني">东方御府中餐厅</h4>
+            <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">09</span>
+          <div>
+            <h4 data-t3="Aicha 奶茶店|Aicha — Bubble Tea Store|آيشا — متجر شاي بالحليب">Aicha 奶茶店</h4>
+            <p data-t3="门店装修 · 开罗|Store fit-out · Cairo|تنفيذ متجر · القاهرة">门店装修 · 开罗</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-group reveal" data-cat="hosp">
+      <div class="sw-head">
+        <h3><span data-t3="文旅娱乐|Hospitality · Leisure|ضيافة وترفيه">文旅娱乐</span><span class="en">Hospitality · Leisure</span></h3>
+        <span class="cnt">10 — 13</span>
+      </div>
+      <div class="sw-list">
+        <div class="sw-item">
+          <span class="sw-n">10</span>
+          <div>
+            <h4 data-t3="利恩之家民宿酒店|Lien House — Boutique Guesthouse|بيت ليان — بيت ضيافة">利恩之家民宿酒店</h4>
+            <p data-t3="设计与装修 · 埃及|Design &amp; fit-out · Egypt|تصميم وتنفيذ · مصر">设计与装修 · 埃及</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">11</span>
+          <div>
+            <h4 data-t3="船长俱乐部|Captain Club|نادي الكابتن">船长俱乐部</h4>
+            <p data-t3="设计与装修 · 埃及|Design &amp; fit-out · Egypt|تصميم وتنفيذ · مصر">设计与装修 · 埃及</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">12</span>
+          <div>
+            <h4 data-t3="至尊 KTV|Zhizun KTV|كاراوكي تشي تسون">至尊 KTV</h4>
+            <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
+          </div>
+        </div>
+        <div class="sw-item">
+          <span class="sw-n">13</span>
+          <div>
+            <h4 data-t3="金色年华 KTV|Golden Age KTV|كاراوكي غولدن إيج">金色年华 KTV</h4>
+            <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sw-strip reveal">
+    <figure class="pcard">
       <div class="ph"><img src="assets/office-open.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-i18n="p.1t">企业总部办公区</span><span class="c" data-i18n="p.1c">办公 · 新开罗</span></figcaption>
+      <figcaption><span class="t" data-t3="办公空间|Workplace|مساحات عمل">办公空间</span><span class="c" data-t3="办公|Office|مكاتب">办公</span></figcaption>
     </figure>
-    <figure class="pcard reveal" data-cat="office">
-      <div class="ph"><img src="assets/boardroom.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-i18n="p.2t">董事会议室</span><span class="c" data-i18n="p.2c">办公 · 新开罗</span></figcaption>
-    </figure>
-    <figure class="pcard reveal" data-cat="retail">
-      <div class="ph"><img src="assets/retail.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-i18n="p.3t">品牌零售展厅</span><span class="c" data-i18n="p.3c">展陈 · 开罗</span></figcaption>
-    </figure>
-    <figure class="pcard reveal" data-cat="res">
-      <div class="ph"><img src="assets/villa-majlis.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-i18n="p.4t">别墅会客厅</span><span class="c" data-i18n="p.4c">住宅 · 新开罗</span></figcaption>
-    </figure>
-    <figure class="pcard reveal" data-cat="fb">
+    <figure class="pcard">
       <div class="ph"><img src="assets/restaurant.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-i18n="p.5t">精品餐厅</span><span class="c" data-i18n="p.5c">餐饮 · 开罗</span></figcaption>
+      <figcaption><span class="t" data-t3="餐饮空间|Dining|مساحات مطاعم">餐饮空间</span><span class="c" data-t3="餐饮|F&amp;B|مطاعم">餐饮</span></figcaption>
     </figure>
-    <figure class="pcard reveal" data-cat="fur">
-      <div class="ph"><img src="assets/furniture.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-i18n="p.6t">胡桃木餐边柜</span><span class="c" data-i18n="p.6c">家具 · 自有工厂</span></figcaption>
+    <figure class="pcard">
+      <div class="ph"><img src="assets/villa-majlis.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption><span class="t" data-t3="会所与民宿|Club &amp; Guesthouse|نادٍ وبيت ضيافة">会所与民宿</span><span class="c" data-t3="文旅|Hospitality|ضيافة">文旅</span></figcaption>
     </figure>
-    <figure class="pcard wide reveal" data-cat="fur">
-      <div class="ph"><img src="assets/showroom.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-i18n="p.7t">家具展厅</span><span class="c" data-i18n="p.7c">家具 · 开罗</span></figcaption>
+    <figure class="pcard">
+      <div class="ph"><img src="assets/retail.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption><span class="t" data-t3="零售展厅|Retail Showroom|صالة عرض">零售展厅</span><span class="c" data-t3="零售|Retail|تجزئة">零售</span></figcaption>
     </figure>
   </div>
-  <p class="proj-note" data-i18n="proj.note">本页图片为设计效果表现，非竣工实景照片。</p>
+  <p class="proj-note" data-i18n="proj.note">上列为实际承接项目；下方图片为设计效果表现，非竣工实景照片。</p>
 </section>
 
 <!-- ============ CRAFT ============ -->
@@ -697,7 +811,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
       <h4 data-i18n="foot.links">导航</h4>
       <a href="#about" data-i18n="nav.about">关于</a>
       <a href="#services" data-i18n="nav.services">服务</a>
-      <a href="#projects" data-i18n="nav.projects">案例</a>
+      <a href="#projects" data-i18n="nav.projects">代表作</a>
       <a href="#craft" data-i18n="nav.craft">工艺</a>
       <a href="#credentials" data-i18n="nav.credentials">资质</a>
       <a class="foot-ext" href="https://dynastygroup-egypt.github.io/" target="_blank" rel="noopener" data-i18n="foot.studio">设计师主页 ↗</a>
@@ -737,7 +851,7 @@ const CONTACT = {
 /* ================= i18n ================= */
 const T = {
   zh: {
-    "nav.about":"关于","nav.services":"服务","nav.projects":"案例","nav.craft":"工艺","nav.credentials":"资质","nav.contact":"联系","nav.cta":"获取方案",
+    "nav.about":"关于","nav.services":"服务","nav.projects":"代表作","nav.craft":"工艺","nav.credentials":"资质","nav.contact":"联系","nav.cta":"获取方案",
     "hero.eyebrow":"室内设计 · 精装施工 · 家具制造",
     "hero.title":"以东方工艺<br>构筑<em>埃及空间</em>",
     "hero.desc":"从深化设计到自有工厂，再到现场交付——王朝用一个团队，把效果图上的空间真正落地。",
@@ -761,9 +875,9 @@ const T = {
     "svc.4t":"项目管理与工厂重整","svc.4d":"为工业、服务与公用设施项目提供建设管理与执行监督，并为工厂提供技术与管理重整咨询。",
     "svc.5t":"物资供应与设备租赁","svc.5d":"建材、家具与设备的集中采购与供应；施工机械设备租赁（不含融资租赁）。",
     "svc.6t":"出口与转口贸易","svc.6d":"依托中国供应链，向埃及及周边市场出口建材、家具与工具，并独立核算。",
-    "proj.eyebrow":"03 — 案例","proj.title":"设计案例",
-    "proj.lead":"办公、展陈、住宅、餐饮与家具的空间样本——每一处都由设计、工厂与现场三端共同完成。",
-    "proj.all":"全部","proj.office":"办公","proj.retail":"展陈","proj.res":"住宅","proj.fb":"餐饮","proj.fur":"家具",
+    "proj.eyebrow":"03 — 代表作","proj.title":"代表作",
+    "proj.lead":"从央企总部到连锁餐饮——办公、零售、餐饮与文旅共十三个已承接项目，设计、工厂与现场一体交付。",
+    "proj.all":"全部","proj.corp":"企业办公","proj.fnb":"餐饮零售","proj.hosp":"文旅娱乐",
     "p.1t":"企业总部办公区","p.1c":"办公 · 新开罗",
     "p.2t":"董事会议室","p.2c":"办公 · 新开罗",
     "p.3t":"品牌零售展厅","p.3c":"展陈 · 开罗",
@@ -771,7 +885,7 @@ const T = {
     "p.5t":"精品餐厅","p.5c":"餐饮 · 开罗",
     "p.6t":"胡桃木餐边柜","p.6c":"家具 · 自有工厂",
     "p.7t":"家具展厅","p.7c":"家具 · 开罗",
-    "proj.note":"本页图片为设计效果表现，非竣工实景照片。",
+    "proj.note":"上列为实际承接项目；下方图片为设计效果表现，非竣工实景照片。",
     "craft.eyebrow":"04 — 工艺","craft.title":"从一张图纸，<br>到一次交付",
     "craft.lead":"六个阶段，每一步都有可核对的交付物：图纸、封样、编号、验收单。",
     "craft.cap":"石材与黄铜收边 · 工厂预制节点",
@@ -832,9 +946,9 @@ const T = {
     "svc.4t":"Project Management & Factory Restructuring","svc.4d":"Construction management and execution supervision for industrial, service and utility projects, plus technical and administrative restructuring for factories.",
     "svc.5t":"Supply & Equipment Rental","svc.5d":"Centralised procurement and supply of materials, furniture and equipment; rental of construction machinery (excluding financial leasing).",
     "svc.6t":"Export & Re-export Trade","svc.6d":"Building materials, furniture and tools exported to Egypt and neighbouring markets, with independent financial accounting.",
-    "proj.eyebrow":"03 — Projects","proj.title":"Selected design studies",
-    "proj.lead":"Spatial samples across workplace, retail, residential, F&B and furniture — each one delivered by design, factory and site together.",
-    "proj.all":"All","proj.office":"Workplace","proj.retail":"Retail","proj.res":"Residential","proj.fb":"F&B","proj.fur":"Furniture",
+    "proj.eyebrow":"03 — Selected Works","proj.title":"Selected Works",
+    "proj.lead":"From SOE headquarters to chain restaurants — thirteen delivered projects across workplace, retail, F&B and hospitality, built by one team across design, factory and site.",
+    "proj.all":"All","proj.corp":"Corporate Office","proj.fnb":"F&B · Retail","proj.hosp":"Hospitality · Leisure",
     "p.1t":"Corporate Workspace","p.1c":"Workplace · New Cairo",
     "p.2t":"Boardroom","p.2c":"Workplace · New Cairo",
     "p.3t":"Retail Gallery","p.3c":"Retail · Cairo",
@@ -842,7 +956,7 @@ const T = {
     "p.5t":"Boutique Restaurant","p.5c":"F&B · Cairo",
     "p.6t":"Walnut Sideboard","p.6c":"Furniture · In-house",
     "p.7t":"Furniture Showroom","p.7c":"Furniture · Cairo",
-    "proj.note":"Images on this page are design visualisations, not photographs of completed sites.",
+    "proj.note":"Projects listed above are actual commissions; the images below are design visualisations, not photographs of completed sites.",
     "craft.eyebrow":"04 — Process","craft.title":"From one drawing<br>to one handover",
     "craft.lead":"Six stages, each with a deliverable you can check: drawings, samples, packing lists, acceptance sheets.",
     "craft.cap":"Stone and brass shadow gap — factory node",
@@ -903,9 +1017,9 @@ const T = {
     "svc.4t":"إدارة المشروعات وإعادة هيكلة المصانع","svc.4d":"إدارة التنفيذ والإشراف للمشروعات الصناعية والخدمية والمرافق، وإعادة الهيكلة الفنية والإدارية للمصانع.",
     "svc.5t":"التوريدات وتأجير المعدات","svc.5d":"توريد مواد البناء والأثاث والمعدات مركزيًا، وتأجير معدات وآلات الإنشاء (فيما عدا التأجير التمويلي).",
     "svc.6t":"التصدير والتجارة الخارجية","svc.6d":"تصدير مواد البناء والأثاث والعدد إلى مصر والأسواق المجاورة مع حسابات مالية مستقلة.",
-    "proj.eyebrow":"٠٣ — المشاريع","proj.title":"نماذج تصميمية",
-    "proj.lead":"نماذج لمساحات المكاتب والتجزئة والمساكن والمطاعم والأثاث — كل واحدة بتكامل التصميم والمصنع والموقع.",
-    "proj.all":"الكل","proj.office":"مكاتب","proj.retail":"تجزئة","proj.res":"سكني","proj.fb":"مطاعم","proj.fur":"أثاث",
+    "proj.eyebrow":"٠٣ — أعمال مختارة","proj.title":"أعمال مختارة",
+    "proj.lead":"من مقار الشركات الكبرى إلى سلاسل المطاعم — ثلاثة عشر مشروعًا منفذًا في المكاتب والتجزئة والمطاعم والضيافة، بفريق واحد للتصميم والمصنع والموقع.",
+    "proj.all":"الكل","proj.corp":"مكاتب الشركات","proj.fnb":"مطاعم وتجزئة","proj.hosp":"ضيافة وترفيه",
     "p.1t":"مساحة عمل المقر","p.1c":"مكاتب · القاهرة الجديدة",
     "p.2t":"قاعة مجلس الإدارة","p.2c":"مكاتب · القاهرة الجديدة",
     "p.3t":"صالة عرض تجارية","p.3c":"تجزئة · القاهرة",
@@ -913,7 +1027,7 @@ const T = {
     "p.5t":"مطعم","p.5c":"مطاعم · القاهرة",
     "p.6t":"خزانة جوز","p.6c":"أثاث · مصنعنا",
     "p.7t":"صالة أثاث","p.7c":"أثاث · القاهرة",
-    "proj.note":"الصور المعروضة هي تصورات تصميمية وليست صورًا فوتوغرافية لمواقع منفذة.",
+    "proj.note":"المشاريع المذكورة أعلاه أعمال منفذة فعليًا؛ والصور أدناه تصورات تصميمية وليست صورًا فوتوغرافية لمواقع منفذة.",
     "craft.eyebrow":"٠٤ — مراحل التنفيذ","craft.title":"من رسم واحد<br>إلى تسليم واحد",
     "craft.lead":"ست مراحل، لكل منها مخرج قابل للمراجعة: رسومات، عينات، أرقام تصنيع، محاضر استلام.",
     "craft.cap":"تفصيلة رخام ونحاس — عقدة تصنيع مسبق",
@@ -967,6 +1081,12 @@ function setLang(l){
     const v = T[lang][el.dataset.i18nHtml];
     if (v != null) el.innerHTML = v;
   });
+  const LI = {zh:0, en:1, ar:2};
+  document.querySelectorAll('[data-t3]').forEach(el=>{
+    const parts = el.dataset.t3.split('|');
+    const v = parts[LI[lang]];
+    if (v) el.textContent = v;
+  });
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active', b.dataset.lang === lang));
 }
 document.querySelectorAll('.lang button').forEach(b=>{
@@ -1015,17 +1135,15 @@ const revObs = new IntersectionObserver((entries, obs)=>{
 }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
 
-/* ================= project filter ================= */
+/* ================= selected works filter ================= */
 const chips = [...document.querySelectorAll('.chip')];
-const cards = [...document.querySelectorAll('.pcard')];
+const groups = [...document.querySelectorAll('.sw-group')];
 chips.forEach(chip=>{
   chip.addEventListener('click', ()=>{
     chips.forEach(c=>c.classList.toggle('active', c === chip));
     const f = chip.dataset.filter;
-    cards.forEach(card=>{
-      const show = f === 'all' || card.dataset.cat === f;
-      card.style.display = show ? '' : 'none';
-      if (show){ card.classList.add('in'); }
+    groups.forEach(g=>{
+      g.style.display = (f === 'all' || g.dataset.cat === f) ? '' : 'none';
     });
   });
 });
@@ -1034,6 +1152,7 @@ chips.forEach(chip=>{
 const lb = document.getElementById('lb');
 const lbimg = document.getElementById('lbimg');
 const lbcap = document.getElementById('lbcap');
+const cards = [...document.querySelectorAll('.pcard')];
 cards.forEach(card=>{
   card.addEventListener('click', ()=>{
     const img = card.querySelector('img');
