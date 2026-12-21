@@ -10,7 +10,8 @@
 <meta property="og:title" content="王朝建筑装饰 · DYNASTY">
 <meta property="og:description" content="Interior design, turnkey fit-out and custom furniture manufacturing in Cairo, Egypt.">
 <meta property="og:image" content="assets/hero-lobby.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0b'/%3E%3Crect x='6.5' y='6.5' width='51' height='51' fill='none' stroke='%23c2a15e' stroke-width='2'/%3E%3Ctext x='32' y='34' font-family='Georgia,serif' font-size='30' fill='%23c2a15e' text-anchor='middle' dominant-baseline='central'%3E王%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://miaoda.feishu.cn">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
 <script type="application/ld+json">
@@ -20,6 +21,7 @@
   "name": "Dynasty Building Decoration",
   "alternateName": ["王朝建筑装饰工程有限公司", "شركة ديناستي للهندسة الديكور وصناعة الأثاث"],
   "url": "https://dynastygroup-egypt.github.io/dynasty-website/",
+  "logo": "https://dynastygroup-egypt.github.io/dynasty-website/assets/logo-color.png",
   "foundingDate": "2024-07-29",
   "taxID": "766-625-934",
   "description": "Interior design, turnkey fit-out, custom furniture manufacturing, general contracting and project management in Egypt.",
@@ -78,7 +80,7 @@ p{margin:0}
 .header.solid{background:rgba(8,8,9,.9);backdrop-filter:blur(16px) saturate(120%);border-bottom:1px solid var(--line-d)}
 .header.solid .header-inner{height:68px}
 .brand{display:flex;align-items:center;gap:14px;flex:0 0 auto}
-.brand svg{width:40px;height:40px;color:var(--gold);flex:0 0 auto}
+.brand img.brand-logo{width:48px;height:48px;object-fit:contain;flex:0 0 auto;display:block}
 .brand .cn{display:block;font-family:var(--serif);font-size:21px;letter-spacing:.26em;line-height:1.1;color:#fff}
 .brand .en{display:block;font-size:8.5px;letter-spacing:.34em;color:rgba(244,241,234,.55);margin-top:5px}
 .nav{display:flex;gap:clamp(18px,2.4vw,38px)}
@@ -232,7 +234,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
 .cred-row dd{margin:0;line-height:1.85;color:#26241f}
 .cred-row dd.latin{font-family:"Cormorant Garamond",Georgia,serif;font-size:16px;letter-spacing:.02em}
 .cred-side{border:1px solid var(--line-l);padding:clamp(20px,2.4vw,32px);background:var(--bone-2)}
-.cred-side .seal{width:64px;height:64px;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);font-size:26px;color:#8a6d33;margin-bottom:20px}
+.cred-side .seal-logo{width:100%;max-width:210px;height:auto;display:block;margin:0 0 20px}
 .cred-side h3{font-family:var(--serif);font-size:20px;line-height:1.4;margin-bottom:10px}
 .cred-side p{font-size:12.5px;line-height:1.9;color:var(--muted-d)}
 .cred-side .doc{margin-top:16px;font-size:11px;letter-spacing:.08em;color:var(--muted)}
@@ -267,7 +269,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
 .footer{background:#070708;padding:clamp(46px,6vw,76px) var(--pad) 28px;border-top:1px solid var(--line-d)}
 .foot-top{display:grid;grid-template-columns:1.3fr .9fr .9fr;gap:clamp(24px,4vw,60px);padding-bottom:40px;border-bottom:1px solid var(--line-d)}
 .foot-brand{display:flex;gap:16px;align-items:flex-start}
-.foot-brand svg{width:46px;height:46px;color:var(--gold);flex:0 0 auto}
+.foot-brand img.foot-logo{width:62px;height:62px;object-fit:contain;flex:0 0 auto;display:block;opacity:.95}
 .foot-brand .cn{font-family:var(--serif);font-size:24px;letter-spacing:.26em;color:#fff;line-height:1.2}
 .foot-brand .en{font-size:8.5px;letter-spacing:.32em;color:rgba(244,241,234,.45);margin-top:6px}
 .foot-tag{margin-top:18px;font-size:12px;color:rgba(244,241,234,.4);line-height:1.9;letter-spacing:.04em;max-width:340px}
@@ -327,6 +329,8 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
   .foot-top{grid-template-columns:1fr}
   .brand .cn{font-size:18px}
   .brand .en{letter-spacing:.26em}
+  .brand img.brand-logo{width:40px;height:40px}
+  .cred-side .seal-logo{max-width:170px}
   .lang button{padding:4px 7px;font-size:10px}
 }
 </style>
@@ -338,11 +342,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
 <header class="header" id="header">
   <div class="header-inner">
     <a class="brand" href="#top" aria-label="Dynasty home">
-      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
-        <rect x="3" y="3" width="58" height="58" stroke="currentColor" stroke-width="1.4"/>
-        <rect x="9.5" y="9.5" width="45" height="45" stroke="currentColor" stroke-width=".6" opacity=".45"/>
-        <text x="32" y="33" font-family="Georgia,serif" font-size="26" fill="currentColor" text-anchor="middle" dominant-baseline="central">王</text>
-      </svg>
+      <img class="brand-logo" src="assets/logo-color.png" alt="Dynasty Building Decoration" width="48" height="48">
       <span>
         <span class="cn">王朝</span>
         <span class="en">DYNASTY</span>
@@ -432,7 +432,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
     </figure>
     <div class="about-copy reveal">
       <p class="strong" data-i18n="about.p1">我们把中国的深化设计能力、工厂化生产与供应链，和埃及本地的施工资源、报批流程与劳务组织放在同一条链条上。</p>
-      <p data-i18n="about.p2">总部位于开罗马阿迪（Maadi），并在新开罗第一聚居区（التجمع الأول）设有分支。团队长期服务中东与北非的办公、商业与住宅项目，从一张平面图开始，到家具出厂、现场安装、分项验收，全程由同一支团队负责。</p>
+      <p data-i18n="about.p2">总部位于开罗马阿迪（Maadi），并在新开罗雅思敏二区（الياسمين ٢ — فيلا ٧٤）设有分支。团队长期服务中东与北非的办公、商业与住宅项目，从一张平面图开始，到家具出厂、现场安装、分项验收，全程由同一支团队负责。</p>
       <blockquote data-i18n="about.quote">空间的品质，藏在看不见的节点里。</blockquote>
       <div class="values">
         <div class="value">
@@ -608,12 +608,12 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
       <div class="cred-row"><dt data-i18n="cred.r9">注册资本</dt><dd data-i18n="cred.v9">EGP 2,000,000（贰百万埃及镑）</dd></div>
       <div class="cred-row"><dt data-i18n="cred.r10">成立日期</dt><dd class="latin">2024-07-29</dd></div>
       <div class="cred-row"><dt data-i18n="cred.r11">注册地址</dt><dd data-i18n="cred.v11">1000 号街，阿迈勒延伸段（Amal Extension），马阿迪，开罗</dd></div>
-      <div class="cred-row"><dt data-i18n="cred.r12">分支机构</dt><dd data-i18n="cred.v12">新开罗第一聚居区（Al-Tagamoa Al-Awal），开罗</dd></div>
+      <div class="cred-row"><dt data-i18n="cred.r12">分支机构</dt><dd data-i18n="cred.v12">新开罗 · 雅思敏二区，74 号别墅</dd></div>
       <div class="cred-row"><dt data-i18n="cred.r13">经营范围</dt><dd data-i18n="cred.v13">家具制造（家用/办公）、装饰工程、总承包与综合施工、项目管理与工厂重整、物资供应与设备租赁、出口贸易</dd></div>
     </dl>
 
     <aside class="cred-side reveal">
-      <div class="seal">王</div>
+      <img class="seal-logo" src="assets/logo-color.png" alt="Dynasty Building Decoration · logo" width="220" height="220">
       <h3 data-i18n="cred.sideT">商业注册证原件</h3>
       <p data-i18n="cred.sideP">由埃及商业登记局签发，含阿语与英文名称、注册资本、经营范围与分支信息。</p>
       <p class="doc">CR2600453635 · 2026-09-16</p>
@@ -639,9 +639,9 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
         <div class="sub">1000 Amal Extension St., Maadi, Cairo</div>
       </div>
       <div class="addr-block">
-        <div class="lbl" data-i18n="contact.br">分支机构 · 新开罗</div>
-        <div class="val" data-i18n="contact.braddr">第一聚居区（Al-Tagamoa Al-Awal），新开罗</div>
-        <div class="sub">Al-Tagamoa Al-Awal, New Cairo</div>
+        <div class="lbl" data-i18n="contact.br">分支机构 · 新开罗 雅思敏二区</div>
+        <div class="val" data-i18n="contact.braddr">雅思敏二区 74 号别墅，新开罗</div>
+        <div class="sub">Villa 74, Al Yasmin 2, New Cairo</div>
       </div>
       <div class="contact-list">
         <a class="cline" href="tel:+201157063255">
@@ -684,7 +684,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
   <div class="foot-top">
     <div>
       <div class="foot-brand">
-        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="3" y="3" width="58" height="58" stroke="currentColor" stroke-width="1.2"/><text x="32" y="33" font-family="Georgia,serif" font-size="26" fill="currentColor" text-anchor="middle" dominant-baseline="central">王</text></svg>
+        <img class="foot-logo" src="assets/logo-color.png" alt="Dynasty Building Decoration" width="62" height="62">
         <div>
           <div class="cn">王朝</div>
           <div class="en">DYNASTY · CAIRO</div>
@@ -747,7 +747,7 @@ const T = {
     "about.lead":"2024 年成立于开罗，依据埃及《投资法》第 72 号设立的全外资有限责任公司，商业注册号 237657。",
     "about.cap":"中埃团队在施工现场复核节点 · 开罗",
     "about.p1":"我们把中国的深化设计能力、工厂化生产与供应链，和埃及本地的施工资源、报批流程与劳务组织放在同一条链条上。",
-    "about.p2":"总部位于开罗马阿迪（Maadi），并在新开罗第一聚居区设有分支。团队长期服务中东与北非的办公、商业与住宅项目，从一张平面图开始，到家具出厂、现场安装、分项验收，全程由同一支团队负责。",
+    "about.p2":"总部位于开罗马阿迪（Maadi），并在新开罗雅思敏二区（الياسمين ٢ — فيلا ٧٤）设有分支。团队长期服务中东与北非的办公、商业与住宅项目，从一张平面图开始，到家具出厂、现场安装、分项验收，全程由同一支团队负责。",
     "about.quote":"空间的品质，藏在看不见的节点里。",
     "val.1t":"设计与施工同源","val.1d":"深化设计与现场施工由同一团队负责，图纸与落地之间没有传递损耗。",
     "val.2t":"自有家具工厂","val.2d":"木作、固定家具、软包与金属件在自有工厂预制，工期可控、节点以毫米计。",
@@ -790,14 +790,14 @@ const T = {
     "cred.v5":"埃及《投资法》第 72 号（2017 年第 72 号法）",
     "cred.v9":"EGP 2,000,000（贰百万埃及镑）",
     "cred.v11":"1000 号街，阿迈勒延伸段（Amal Extension），马阿迪，开罗",
-    "cred.v12":"新开罗第一聚居区（Al-Tagamoa Al-Awal），开罗",
+    "cred.v12":"新开罗 · 雅思敏二区，74 号别墅",
     "cred.v13":"家具制造（家用/办公）、装饰工程、总承包与综合施工、项目管理与工厂重整、物资供应与设备租赁、出口贸易",
     "cred.sideT":"商业注册证原件","cred.sideP":"由埃及商业登记局签发，含阿语与英文名称、注册资本、经营范围与分支信息。",
     "cred.dl":"下载商业注册证（PDF）",
     "contact.eyebrow":"06 — 联系","contact.title":"让我们谈谈您的空间",
     "contact.lead":"带上平面图或现场照片，我们可以在 3 个工作日内给出空间方案方向与预算区间。",
     "contact.hq":"总部 · 马阿迪","contact.hqaddr":"1000 号街，阿迈勒延伸段，马阿迪，开罗",
-    "contact.br":"分支机构 · 新开罗","contact.braddr":"第一聚居区（Al-Tagamoa Al-Awal），新开罗",
+    "contact.br":"分支机构 · 新开罗 雅思敏二区","contact.braddr":"雅思敏二区 74 号别墅，新开罗",
     "contact.hours":"工作时间：周日至周四 09:00–18:00（开罗时间）",
     "contact.founder":"创始人主页 · 洪杰",
     "contact.formtitle":"项目询价","contact.formhint":"填写后将以邮件形式发送给我们。",
@@ -818,7 +818,7 @@ const T = {
     "about.lead":"Established in Cairo in 2024 under Egypt's Investment Law No. 72 as a fully foreign-owned limited liability company. Commercial Register 237657.",
     "about.cap":"Chinese and Egyptian team reviewing details on site, Cairo",
     "about.p1":"We put Chinese design development, prefabricated production and supply chain on the same line as Egyptian site resources, permitting procedures and labour organisation.",
-    "about.p2":"Headquartered in Maadi, Cairo, with a branch in Al-Tagamoa Al-Awal, New Cairo. Our team works on office, retail and residential projects across the Middle East and North Africa — from the first plan to factory release, site installation and handover, always under one team.",
+    "about.p2":"Headquartered in Maadi, Cairo, with a branch at Villa 74, Al Yasmin 2, New Cairo. Our team works on office, retail and residential projects across the Middle East and North Africa — from the first plan to factory release, site installation and handover, always under one team.",
     "about.quote":"Quality lives in the details you never see.",
     "val.1t":"Design and build as one","val.1d":"The team that develops the drawings also runs the site, so nothing is lost in translation.",
     "val.2t":"Our own furniture factory","val.2d":"Joinery, built-ins, upholstery and metalwork are prefabricated in-house, measured in millimetres.",
@@ -861,14 +861,14 @@ const T = {
     "cred.v5":"Egypt Investment Law No. 72 of 2017",
     "cred.v9":"EGP 2,000,000",
     "cred.v11":"1000 Amal Extension St., Maadi, Cairo",
-    "cred.v12":"Al-Tagamoa Al-Awal, New Cairo",
+    "cred.v12":"Al Yasmin 2, Villa 74, New Cairo",
     "cred.v13":"Furniture manufacturing (residential/office), decoration works, general and integrated contracting, project management and factory restructuring, supply and equipment rental, export trade",
     "cred.sideT":"Commercial Register extract","cred.sideP":"Issued by the Egyptian Commercial Registration Authority, showing Arabic and English names, capital, activities and branch details.",
     "cred.dl":"Download register (PDF)",
     "contact.eyebrow":"06 — Contact","contact.title":"Let's talk about your space",
     "contact.lead":"Send us a plan or site photos and we will come back within three working days with a design direction and a budget band.",
     "contact.hq":"Head office · Maadi","contact.hqaddr":"1000 Amal Extension St., Maadi, Cairo",
-    "contact.br":"Branch · New Cairo","contact.braddr":"Al-Tagamoa Al-Awal, New Cairo",
+    "contact.br":"Branch · Al Yasmin 2, New Cairo","contact.braddr":"Villa 74, Al Yasmin 2, New Cairo",
     "contact.hours":"Working hours: Sunday–Thursday 09:00–18:00 (Cairo time)",
     "contact.founder":"Founder's page · Hong Jie",
     "contact.formtitle":"Project enquiry","contact.formhint":"Submitting opens your email client with the details filled in.",
@@ -889,7 +889,7 @@ const T = {
     "about.lead":"تأسست في القاهرة عام ٢٠٢٤ وفق قانون الاستثمار المصري رقم ٧٢ لسنة ٢٠١٧، كشركة ذات مسئولية محدودة بملكية أجنبية كاملة. سجل تجاري ٢٣٧٦٥٧.",
     "about.cap":"فريق مصري وصيني يراجع التفاصيل في الموقع · القاهرة",
     "about.p1":"نضع قدرات التصميم التنفيذي والتصنيع المسبق وسلسلة التوريد الصينية على خط واحد مع موارد التنفيذ المصرية وإجراءات التراخيص وتنظيم العمالة.",
-    "about.p2":"المقر الرئيسي في المعادي بالقاهرة، وفرع في التجمع الأول بالقاهرة الجديدة. يعمل فريقنا على مشروعات المكاتب والتجزئة والمساكن في الشرق الأوسط وشمال أفريقيا — من أول مخطط حتى خروج الأثاث من المصنع والتركيب والتسليم، بمسؤولية فريق واحد.",
+    "about.p2":"المقر الرئيسي في المعادي بالقاهرة، وفرع في الياسمين ٢ — فيلا ٧٤، القاهرة الجديدة. يعمل فريقنا على مشروعات المكاتب والتجزئة والمساكن في الشرق الأوسط وشمال أفريقيا — من أول مخطط حتى خروج الأثاث من المصنع والتركيب والتسليم، بمسؤولية فريق واحد.",
     "about.quote":"جودة المكان تسكن في التفاصيل التي لا تُرى.",
     "val.1t":"التصميم والتنفيذ بفريق واحد","val.1d":"الفريق الذي يطوّر الرسومات هو نفسه من ينفذ في الموقع، فلا شيء يضيع بين الطرفين.",
     "val.2t":"مصنع أثاث خاص","val.2d":"الأعمال الخشبية والأثاث الثابت والتنجيد والمعادن تُصنَّع مسبقًا داخليًا بدقة المليمتر.",
@@ -932,14 +932,14 @@ const T = {
     "cred.v5":"قانون الاستثمار رقم ٧٢ لسنة ٢٠١٧",
     "cred.v9":"٢٠٠٠٠٠٠ جنيه مصري",
     "cred.v11":"١٠٠٠ ش امتداد الأمل — المعادي — القاهرة",
-    "cred.v12":"التجمع الأول — القاهرة الجديدة",
+    "cred.v12":"الياسمين ٢ — فيلا ٧٤، القاهرة الجديدة",
     "cred.v13":"تصنيع وتشغيل مصنع للأثاث المنزلي والمكتبي، أعمال الديكور، المقاولات العامة والمتكاملة، إدارة تنفيذ المشروعات وإعادة هيكلة المصانع، التوريدات وتأجير المعدات، التصدير",
     "cred.sideT":"مستخرج السجل التجاري","cred.sideP":"صادر عن جهاز تنمية التجارة الداخلية ويشمل الاسمين العربي والإنجليزي ورأس المال والأنشطة وبيانات الفرع.",
     "cred.dl":"تحميل المستخرج (PDF)",
     "contact.eyebrow":"٠٦ — اتصل بنا","contact.title":"لنتحدث عن مساحتك",
     "contact.lead":"أرسل لنا مخططًا أو صورًا للموقع، وسنعود إليك خلال ثلاثة أيام عمل باتجاه تصميمي ونطاق ميزانية.",
     "contact.hq":"المقر الرئيسي · المعادي","contact.hqaddr":"١٠٠٠ ش امتداد الأمل — المعادي — القاهرة",
-    "contact.br":"الفرع · القاهرة الجديدة","contact.braddr":"التجمع الأول — القاهرة الجديدة",
+    "contact.br":"الفرع · الياسمين ٢ — القاهرة الجديدة","contact.braddr":"فيلا ٧٤ — الياسمين ٢ — القاهرة الجديدة",
     "contact.hours":"ساعات العمل: الأحد – الخميس ٠٩:٠٠–١٨:٠٠ (توقيت القاهرة)",
     "contact.founder":"صفحة المؤسس · هونغ جيه",
     "contact.formtitle":"طلب عرض سعر","contact.formhint":"سيتم فتح برنامج البريد لإرسال التفاصيل.",
