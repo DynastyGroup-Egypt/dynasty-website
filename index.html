@@ -209,6 +209,23 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
 .pcard .c{font-size:10.5px;letter-spacing:.16em;color:var(--muted);text-align:end;white-space:nowrap}
 .proj-note{margin-top:clamp(26px,3vw,40px);font-size:11.5px;letter-spacing:.06em;color:var(--muted);border-top:1px solid var(--line-l);padding-top:16px}
 
+/* ============ project dossier ============ */
+.dos-grid{display:grid;grid-template-columns:.6fr 1.4fr;gap:clamp(20px,3vw,46px);align-items:start}
+.dos-info{position:sticky;top:110px}
+.dos-rows{border-top:1px solid var(--line-l);margin:0}
+.dos-row{display:grid;grid-template-columns:74px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--line-l);align-items:baseline}
+.dos-row dt{font-size:10.5px;letter-spacing:.16em;color:var(--muted)}
+.dos-row dd{font-size:13.5px;letter-spacing:.02em;line-height:1.6;margin:0}
+.dos-note{margin-top:18px;font-size:11.5px;line-height:2;color:var(--muted)}
+.dos-btn{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:12px 22px;border:1px solid rgba(10,10,11,.28);font-size:11.5px;letter-spacing:.16em;color:var(--ink);transition:.4s var(--ease)}
+.dos-btn:hover{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+.dos-hero .ph{aspect-ratio:16/9}
+.dos-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.4vw,20px);margin-top:clamp(26px,3vw,42px)}
+.dos-gallery .ph{aspect-ratio:4/3}
+.dos-plan{margin-top:clamp(28px,3.4vw,46px)}
+.dos-plan img{width:100%;display:block;border:1px solid var(--line-l);background:#fff}
+.dos-plan figcaption{margin-top:12px;font-size:10.5px;letter-spacing:.13em;color:var(--muted)}
+
 /* ============ craft ============ */
 .craft-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,72px);align-items:start}
 .craft-left{position:sticky;top:110px}
@@ -328,6 +345,9 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
   .stat:nth-child(2){border-inline-end:0}
   .svc-grid{grid-template-columns:1fr}
   .svc{min-height:auto}
+  .dos-grid{grid-template-columns:1fr}
+  .dos-info{position:static}
+  .dos-gallery{grid-template-columns:1fr 1fr}
   .sw-list{grid-template-columns:1fr}
   .sw-strip{grid-template-columns:1fr 1fr}
   .sw-head{gap:10px}
@@ -665,6 +685,70 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
   <p class="proj-note" data-i18n="proj.note">上列为实际承接项目；下方图片为设计效果表现，非竣工实景照片。</p>
 </section>
 
+<!-- ============ PROJECT DOSSIER ============ -->
+<section class="section" id="dossier">
+  <div class="sec-head reveal">
+    <div>
+      <div class="eyebrow" data-t3="04 — 项目档案|04 — Project Dossier|٠٤ — ملف مشروع">04 — 项目档案</div>
+      <h2 class="sec-title" data-t3="天辰埃及 CFC 设计中心|CNCEC Tianchen — Egypt CFC Design Centre|تيانشن CNCEC — مركز التصميم CFC بمصر">天辰埃及 CFC 设计中心</h2>
+    </div>
+    <p class="sec-lead" data-t3="套内 371.65 m² 的设计中心办公——平面布局与六类空间的效果方案，从入户大厅到独立办公室，逐间给出结构、材质与家具。|A 371.65 m² net design centre — a layout plan plus visuals for six space types, from the arrival hall to private offices, each resolved in structure, material and furniture.|مساحة مكتبية بصافي ٣٧١٫٦٥ م² — مخطط عام وتصورات لستة أنواع من الفراغات، من صالة الدخول إلى المكاتب المستقلة، بتفصيل الإنشاءات والمواد والأثاث.">套内 371.65 m² 的设计中心办公——平面布局与六类空间的效果方案，从入户大厅到独立办公室，逐间给出结构、材质与家具。</p>
+  </div>
+
+  <div class="dos-grid">
+    <div class="dos-info reveal">
+      <dl class="dos-rows">
+        <div class="dos-row"><dt data-t3="客户|Client|العميل">客户</dt><dd data-t3="中化学天辰（CNCEC Tianchen）|CNCEC Tianchen|تيانشن CNCEC">中化学天辰（CNCEC Tianchen）</dd></div>
+        <div class="dos-row"><dt data-t3="业态|Sector|النشاط">业态</dt><dd data-t3="设计中心办公 · 新开罗|Design centre office · New Cairo|مكاتب مركز تصميم · القاهرة الجديدة">设计中心办公 · 新开罗</dd></div>
+        <div class="dos-row"><dt data-t3="套内面积|Net area|المساحة الصافية">套内面积</dt><dd data-t3="371.65 m²|371.65 m²|٣٧١٫٦٥ م²">371.65 m²</dd></div>
+        <div class="dos-row"><dt data-t3="交付内容|Scope|نطاق التسليم">交付内容</dt><dd data-t3="平面布局 · 效果方案 · 施工图|Layout · visuals · working drawings|مخطط عام · تصورات · مخططات تنفيذية">平面布局 · 效果方案 · 施工图</dd></div>
+      </dl>
+      <p class="dos-note" data-t3="本页图片为方案效果表现。方案文件共 8 页，含平面布局、入户大厅、接待区、开放办公区、大会议室、小会议室与独立办公室。|Images here are design visualisations of the scheme. The 8-page proposal covers the layout, arrival hall, reception, open office, main boardroom, small meeting room and private offices.|الصور هنا تصورات تصميمية للعرض. وملف العرض ٨ صفحات يشمل المخطط العام وصالة الدخول والاستقبال والمكتب المفتوح وقاعة الاجتماعات الكبرى والصغرى والمكاتب المستقلة.">本页图片为方案效果表现。方案文件共 8 页，含平面布局、入户大厅、接待区、开放办公区、大会议室、小会议室与独立办公室。</p>
+      <a class="dos-btn" href="assets/docs/tianchen-cfc-scheme.pdf" target="_blank" rel="noopener" data-t3="下载完整方案（PDF · 8 页）|Download full proposal (PDF · 8 pages)|تحميل العرض الكامل (PDF · ٨ صفحات)">下载完整方案（PDF · 8 页）</a>
+    </div>
+
+    <figure class="pcard dos-hero reveal">
+      <div class="ph"><img src="assets/tianchen-lobby.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption>
+        <span class="t" data-t3="入户大厅 · 木格栅与石材前台|Arrival hall · timber screens and stone reception|صالة الدخول · مشربيات خشبية واستقبال حجري">入户大厅 · 木格栅与石材前台</span>
+        <span class="c">01</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="dos-gallery reveal">
+    <figure class="pcard">
+      <div class="ph"><img src="assets/tianchen-reception.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption><span class="t" data-t3="接待区 · 木饰面与竖向格栅|Reception · timber lining and vertical fins|منطقة الاستقبال · تكسية خشبية وشرائح رأسية">接待区 · 木饰面与竖向格栅</span><span class="c">02</span></figcaption>
+    </figure>
+    <figure class="pcard">
+      <div class="ph"><img src="assets/tianchen-open-office.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption><span class="t" data-t3="开放办公区 · 200.05 m²|Open office · 200.05 m²|المكتب المفتوح · ٢٠٠٫٠٥ م²">开放办公区 · 200.05 m²</span><span class="c">03</span></figcaption>
+    </figure>
+    <figure class="pcard">
+      <div class="ph"><img src="assets/tianchen-open-office-2.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption><span class="t" data-t3="开放办公区（二）· 玻璃隔断与喷淋|Open office (2) · glazed partitions|المكتب المفتوح (٢) · فواصل زجاجية">开放办公区（二）· 玻璃隔断与喷淋</span><span class="c">04</span></figcaption>
+    </figure>
+    <figure class="pcard">
+      <div class="ph"><img src="assets/tianchen-boardroom.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption><span class="t" data-t3="大会议室 · 42.02 m²|Main boardroom · 42.02 m²|قاعة الاجتماعات الكبرى · ٤٢٫٠٢ م²">大会议室 · 42.02 m²</span><span class="c">05</span></figcaption>
+    </figure>
+    <figure class="pcard">
+      <div class="ph"><img src="assets/tianchen-small-meeting.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption><span class="t" data-t3="小会议室 · 24.83 m²|Small meeting room · 24.83 m²|قاعة الاجتماعات الصغرى · ٢٤٫٨٣ م²">小会议室 · 24.83 m²</span><span class="c">06</span></figcaption>
+    </figure>
+    <figure class="pcard">
+      <div class="ph"><img src="assets/tianchen-office.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+      <figcaption><span class="t" data-t3="独立办公室 · 玻璃隔断|Private office · glazed partition|مكتب مستقل · فاصل زجاجي">独立办公室 · 玻璃隔断</span><span class="c">07</span></figcaption>
+    </figure>
+  </div>
+
+  <figure class="dos-plan reveal">
+    <img src="assets/tianchen-plan.jpg" alt="" loading="lazy">
+    <figcaption data-t3="平面布局 · 套内 371.65 m² · 开间 30017 mm × 进深 17758 mm|Layout plan · 371.65 m² net · 30,017 mm × 17,758 mm|المخطط العام · ٣٧١٫٦٥ م² صافي · ٣٠٠١٧ × ١٧٧٥٨ مم">平面布局 · 套内 371.65 m² · 开间 30017 mm × 进深 17758 mm</figcaption>
+  </figure>
+</section>
+
 <!-- ============ CRAFT ============ -->
 <section class="section dark" id="craft">
   <div class="craft-grid">
@@ -886,7 +970,7 @@ const T = {
     "p.6t":"胡桃木餐边柜","p.6c":"家具 · 自有工厂",
     "p.7t":"家具展厅","p.7c":"家具 · 开罗",
     "proj.note":"上列为实际承接项目；下方图片为设计效果表现，非竣工实景照片。",
-    "craft.eyebrow":"04 — 工艺","craft.title":"从一张图纸，<br>到一次交付",
+    "craft.eyebrow":"05 — 工艺","craft.title":"从一张图纸，<br>到一次交付",
     "craft.lead":"六个阶段，每一步都有可核对的交付物：图纸、封样、编号、验收单。",
     "craft.cap":"石材与黄铜收边 · 工厂预制节点",
     "craft.cap2":"自有家具工厂 · 数控开料",
@@ -897,7 +981,7 @@ const T = {
     "step.4t":"工厂预制","step.4d":"木作、软包与金属件在自有工厂生产，编号包装直送现场。",
     "step.5t":"进场施工","step.5d":"中埃双语班组按节点推进，周报与影像记录同步留档。",
     "step.6t":"验收交付","step.6d":"分项验收、清洁保护与使用手册移交，进入质保期服务。",
-    "cred.eyebrow":"05 — 资质","cred.title":"真实、可核验的公司信息",
+    "cred.eyebrow":"06 — 资质","cred.title":"真实、可核验的公司信息",
     "cred.lead":"以下信息取自埃及供应与内贸部商业登记局签发的商业注册证（Commercial Register Extract），可通过登记号在线核验。",
     "cred.r1":"中文名称","cred.r2":"英文名称","cred.r3":"阿语名称","cred.r4":"法律形式","cred.r5":"设立依据","cred.r6":"商业注册号","cred.r7":"统一登记号","cred.r8":"税号","cred.r9":"注册资本","cred.r10":"成立日期","cred.r11":"注册地址","cred.r12":"分支机构","cred.r13":"经营范围",
     "cred.v1":"王朝建筑装饰工程有限公司",
@@ -909,7 +993,7 @@ const T = {
     "cred.v13":"家具制造（家用/办公）、装饰工程、总承包与综合施工、项目管理与工厂重整、物资供应与设备租赁、出口贸易",
     "cred.sideT":"商业注册证原件","cred.sideP":"由埃及商业登记局签发，含阿语与英文名称、注册资本、经营范围与分支信息。",
     "cred.dl":"下载商业注册证（PDF）",
-    "contact.eyebrow":"06 — 联系","contact.title":"让我们谈谈您的空间",
+    "contact.eyebrow":"07 — 联系","contact.title":"让我们谈谈您的空间",
     "contact.lead":"带上平面图或现场照片，我们可以在 3 个工作日内给出空间方案方向与预算区间。",
     "contact.hq":"总部 · 马阿迪","contact.hqaddr":"1000 号街，阿迈勒延伸段，马阿迪，开罗",
     "contact.br":"分支机构 · 新开罗 雅思敏二区","contact.braddr":"雅思敏二区 74 号别墅，新开罗",
@@ -957,7 +1041,7 @@ const T = {
     "p.6t":"Walnut Sideboard","p.6c":"Furniture · In-house",
     "p.7t":"Furniture Showroom","p.7c":"Furniture · Cairo",
     "proj.note":"Projects listed above are actual commissions; the images below are design visualisations, not photographs of completed sites.",
-    "craft.eyebrow":"04 — Process","craft.title":"From one drawing<br>to one handover",
+    "craft.eyebrow":"05 — Process","craft.title":"From one drawing<br>to one handover",
     "craft.lead":"Six stages, each with a deliverable you can check: drawings, samples, packing lists, acceptance sheets.",
     "craft.cap":"Stone and brass shadow gap — factory node",
     "craft.cap2":"Our furniture factory — CNC cutting",
@@ -968,7 +1052,7 @@ const T = {
     "step.4t":"Prefabrication","step.4d":"Joinery, upholstery and metalwork produced in our factory, coded and packed for site.",
     "step.5t":"Installation","step.5d":"Bilingual crews follow the programme; weekly reports and site photography logged.",
     "step.6t":"Handover","step.6d":"Trade-by-trade acceptance, protection, O&M manual handover and warranty service.",
-    "cred.eyebrow":"05 — Credentials","cred.title":"Verifiable company information",
+    "cred.eyebrow":"06 — Credentials","cred.title":"Verifiable company information",
     "cred.lead":"The details below come from the Commercial Register Extract issued by Egypt's Commercial Registration Authority and can be verified online by register number.",
     "cred.r1":"Chinese name","cred.r2":"English name","cred.r3":"Arabic name","cred.r4":"Legal form","cred.r5":"Incorporated under","cred.r6":"Commercial register","cred.r7":"Unified number","cred.r8":"Tax ID","cred.r9":"Registered capital","cred.r10":"Established","cred.r11":"Registered address","cred.r12":"Branch","cred.r13":"Activities",
     "cred.v1":"王朝建筑装饰工程有限公司",
@@ -980,7 +1064,7 @@ const T = {
     "cred.v13":"Furniture manufacturing (residential/office), decoration works, general and integrated contracting, project management and factory restructuring, supply and equipment rental, export trade",
     "cred.sideT":"Commercial Register extract","cred.sideP":"Issued by the Egyptian Commercial Registration Authority, showing Arabic and English names, capital, activities and branch details.",
     "cred.dl":"Download register (PDF)",
-    "contact.eyebrow":"06 — Contact","contact.title":"Let's talk about your space",
+    "contact.eyebrow":"07 — Contact","contact.title":"Let's talk about your space",
     "contact.lead":"Send us a plan or site photos and we will come back within three working days with a design direction and a budget band.",
     "contact.hq":"Head office · Maadi","contact.hqaddr":"1000 Amal Extension St., Maadi, Cairo",
     "contact.br":"Branch · Al Yasmin 2, New Cairo","contact.braddr":"Villa 74, Al Yasmin 2, New Cairo",
@@ -1028,7 +1112,7 @@ const T = {
     "p.6t":"خزانة جوز","p.6c":"أثاث · مصنعنا",
     "p.7t":"صالة أثاث","p.7c":"أثاث · القاهرة",
     "proj.note":"المشاريع المذكورة أعلاه أعمال منفذة فعليًا؛ والصور أدناه تصورات تصميمية وليست صورًا فوتوغرافية لمواقع منفذة.",
-    "craft.eyebrow":"٠٤ — مراحل التنفيذ","craft.title":"من رسم واحد<br>إلى تسليم واحد",
+    "craft.eyebrow":"٠٥ — مراحل التنفيذ","craft.title":"من رسم واحد<br>إلى تسليم واحد",
     "craft.lead":"ست مراحل، لكل منها مخرج قابل للمراجعة: رسومات، عينات، أرقام تصنيع، محاضر استلام.",
     "craft.cap":"تفصيلة رخام ونحاس — عقدة تصنيع مسبق",
     "craft.cap2":"مصنع الأثاث — قص CNC",
@@ -1039,7 +1123,7 @@ const T = {
     "step.4t":"التصنيع المسبق","step.4d":"الأعمال الخشبية والتنجيد والمعادن تُنتج في مصنعنا وتُرقّم وتُعبأ للموقع.",
     "step.5t":"التركيب","step.5d":"فرق ثنائية اللغة تسير حسب البرنامج مع تقارير أسبوعية وتوثيق مصور.",
     "step.6t":"التسليم","step.6d":"استلام بندًا ببند، حماية وتنظيف، تسليم دليل التشغيل وخدمة الضمان.",
-    "cred.eyebrow":"٠٥ — السجل التجاري","cred.title":"بيانات رسمية قابلة للتحقق",
+    "cred.eyebrow":"٠٦ — السجل التجاري","cred.title":"بيانات رسمية قابلة للتحقق",
     "cred.lead":"البيانات أدناه مأخوذة من مستخرج السجل التجاري الصادر عن جهاز تنمية التجارة الداخلية، ويمكن التحقق منها برقم السجل.",
     "cred.r1":"الاسم بالصينية","cred.r2":"الاسم بالإنجليزية","cred.r3":"الاسم بالعربية","cred.r4":"الشكل القانوني","cred.r5":"التأسيس وفق","cred.r6":"رقم السجل التجاري","cred.r7":"الرقم الموحد","cred.r8":"الرقم الضريبي","cred.r9":"رأس المال","cred.r10":"تاريخ التأسيس","cred.r11":"العنوان المسجل","cred.r12":"الفرع","cred.r13":"الأنشطة",
     "cred.v1":"王朝建筑装饰工程有限公司",
@@ -1051,7 +1135,7 @@ const T = {
     "cred.v13":"تصنيع وتشغيل مصنع للأثاث المنزلي والمكتبي، أعمال الديكور، المقاولات العامة والمتكاملة، إدارة تنفيذ المشروعات وإعادة هيكلة المصانع، التوريدات وتأجير المعدات، التصدير",
     "cred.sideT":"مستخرج السجل التجاري","cred.sideP":"صادر عن جهاز تنمية التجارة الداخلية ويشمل الاسمين العربي والإنجليزي ورأس المال والأنشطة وبيانات الفرع.",
     "cred.dl":"تحميل المستخرج (PDF)",
-    "contact.eyebrow":"٠٦ — اتصل بنا","contact.title":"لنتحدث عن مساحتك",
+    "contact.eyebrow":"٠٧ — اتصل بنا","contact.title":"لنتحدث عن مساحتك",
     "contact.lead":"أرسل لنا مخططًا أو صورًا للموقع، وسنعود إليك خلال ثلاثة أيام عمل باتجاه تصميمي ونطاق ميزانية.",
     "contact.hq":"المقر الرئيسي · المعادي","contact.hqaddr":"١٠٠٠ ش امتداد الأمل — المعادي — القاهرة",
     "contact.br":"الفرع · الياسمين ٢ — القاهرة الجديدة","contact.braddr":"فيلا ٧٤ — الياسمين ٢ — القاهرة الجديدة",
