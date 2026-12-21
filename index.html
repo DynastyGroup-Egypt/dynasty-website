@@ -234,7 +234,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
 .cred-row dd{margin:0;line-height:1.85;color:#26241f}
 .cred-row dd.latin{font-family:"Cormorant Garamond",Georgia,serif;font-size:16px;letter-spacing:.02em}
 .cred-side{border:1px solid var(--line-l);padding:clamp(20px,2.4vw,32px);background:var(--bone-2)}
-.cred-side .seal-logo{width:100%;max-width:210px;height:auto;display:block;margin:0 0 20px}
+.cred-lockup{width:min(920px,100%);height:auto;display:block;margin:clamp(26px,3.4vw,44px) 0 clamp(30px,4vw,52px)}
 .cred-side h3{font-family:var(--serif);font-size:20px;line-height:1.4;margin-bottom:10px}
 .cred-side p{font-size:12.5px;line-height:1.9;color:var(--muted-d)}
 .cred-side .doc{margin-top:16px;font-size:11px;letter-spacing:.08em;color:var(--muted)}
@@ -595,6 +595,8 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
     <p class="sec-lead" data-i18n="cred.lead">以下信息取自埃及供应与内贸部商业登记局签发的商业注册证（Commercial Register Extract），可通过登记号在线核验。</p>
   </div>
 
+  <img class="cred-lockup reveal" src="assets/logo-lockup.png" alt="王朝建筑装饰工程有限公司 · Dynasty Building Decoration Engineering Co., LTD" width="1600" height="173">
+
   <div class="cred-grid">
     <dl class="cred-card reveal">
       <div class="cred-row"><dt data-i18n="cred.r1">中文名称</dt><dd data-i18n="cred.v1">王朝建筑装饰工程有限公司</dd></div>
@@ -613,7 +615,6 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
     </dl>
 
     <aside class="cred-side reveal">
-      <img class="seal-logo" src="assets/logo-color.png" alt="Dynasty Building Decoration · logo" width="220" height="220">
       <h3 data-i18n="cred.sideT">商业注册证原件</h3>
       <p data-i18n="cred.sideP">由埃及商业登记局签发，含阿语与英文名称、注册资本、经营范围与分支信息。</p>
       <p class="doc">CR2600453635 · 2026-09-16</p>
