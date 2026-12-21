@@ -210,6 +210,13 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
 .proj-note{margin-top:clamp(26px,3vw,40px);font-size:11.5px;letter-spacing:.06em;color:var(--muted);border-top:1px solid var(--line-l);padding-top:16px}
 
 /* ============ project dossier ============ */
+.dos-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(20px,2.4vw,32px)}
+.dos-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:clamp(14px,1.8vw,24px);border-bottom:1px solid var(--line-l);padding-bottom:14px}
+.dos-head h3{font-family:var(--serif);font-size:clamp(19px,2.1vw,26px);font-weight:400;letter-spacing:.04em;line-height:1.45}
+.dos-meta{font-size:10.5px;letter-spacing:.15em;color:var(--muted)}
+.dos-panel[hidden]{display:none}
+.dos-panel .reveal{opacity:1!important;transform:none!important}
+.dos-gallery.two{grid-template-columns:repeat(2,1fr)}
 .dos-grid{display:grid;grid-template-columns:.6fr 1.4fr;gap:clamp(20px,3vw,46px);align-items:start}
 .dos-info{position:sticky;top:110px}
 .dos-rows{border-top:1px solid var(--line-l);margin:0}
@@ -534,7 +541,7 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
       <div class="eyebrow" data-i18n="proj.eyebrow">03 — 代表作</div>
       <h2 class="sec-title" data-i18n="proj.title">代表作</h2>
     </div>
-    <p class="sec-lead" data-i18n="proj.lead">从央企总部到连锁餐饮——办公、零售、餐饮与文旅共十三个已承接项目，设计、工厂与现场一体交付。</p>
+    <p class="sec-lead" data-i18n="proj.lead">从央企总部到连锁餐饮——办公、零售、餐饮与文旅共十四个已承接项目，设计、工厂与现场一体交付。</p>
   </div>
 
   <div class="filters reveal">
@@ -548,7 +555,7 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
     <div class="sw-group reveal" data-cat="corp">
       <div class="sw-head">
         <h3><span data-t3="企业办公|Corporate Office|مكاتب الشركات">企业办公</span><span class="en">Corporate Office</span></h3>
-        <span class="cnt" dir="ltr">01 — 06</span>
+        <span class="cnt" dir="ltr">01 — 07</span>
       </div>
       <div class="sw-list">
         <div class="sw-item">
@@ -593,31 +600,38 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
             <p data-t3="幕墙与室内 · 埃及|Curtain wall &amp; interiors · Egypt|واجهات وديكور داخلي · مصر">幕墙与室内 · 埃及</p>
           </div>
         </div>
+        <div class="sw-item">
+          <span class="sw-n">07</span>
+          <div>
+            <h4 data-t3="湖北敬业集团开罗办公室|Hubei Jingye Group — Cairo Office|هوبي جينغيه — مكتب القاهرة">湖北敬业集团开罗办公室</h4>
+            <p data-t3="品牌展厅与办公 · 开罗|Brand showroom &amp; office · Cairo|صالة عرض ومكاتب · القاهرة">品牌展厅与办公 · 开罗</p>
+          </div>
+        </div>
       </div>
     </div>
 
     <div class="sw-group reveal" data-cat="fnb">
       <div class="sw-head">
         <h3><span data-t3="餐饮零售|F&amp;B · Retail|مطاعم وتجزئة">餐饮零售</span><span class="en">F&amp;B · Retail</span></h3>
-        <span class="cnt" dir="ltr">07 — 09</span>
+        <span class="cnt" dir="ltr">08 — 10</span>
       </div>
       <div class="sw-list">
         <div class="sw-item">
-          <span class="sw-n">07</span>
+          <span class="sw-n">08</span>
           <div>
             <h4 data-t3="云海肴中餐厅|Yun Hai Yao — Chinese Restaurant|يون هاي ياو — مطعم صيني">云海肴中餐厅</h4>
             <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
           </div>
         </div>
         <div class="sw-item">
-          <span class="sw-n">08</span>
+          <span class="sw-n">09</span>
           <div>
             <h4 data-t3="东方御府中餐厅|Dongfang Yufu — Chinese Restaurant|دونغ فانغ يوي فو — مطعم صيني">东方御府中餐厅</h4>
             <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
           </div>
         </div>
         <div class="sw-item">
-          <span class="sw-n">09</span>
+          <span class="sw-n">10</span>
           <div>
             <h4 data-t3="Aicha 奶茶店|Aicha — Bubble Tea Store|آيشا — متجر شاي بالحليب">Aicha 奶茶店</h4>
             <p data-t3="门店装修 · 开罗|Store fit-out · Cairo|تنفيذ متجر · القاهرة">门店装修 · 开罗</p>
@@ -633,28 +647,28 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
       </div>
       <div class="sw-list">
         <div class="sw-item">
-          <span class="sw-n">10</span>
+          <span class="sw-n">11</span>
           <div>
             <h4 data-t3="利恩之家民宿酒店|Lien House — Boutique Guesthouse|بيت ليان — بيت ضيافة">利恩之家民宿酒店</h4>
             <p data-t3="设计与装修 · 埃及|Design &amp; fit-out · Egypt|تصميم وتنفيذ · مصر">设计与装修 · 埃及</p>
           </div>
         </div>
         <div class="sw-item">
-          <span class="sw-n">11</span>
+          <span class="sw-n">12</span>
           <div>
             <h4 data-t3="船长俱乐部|Captain Club|نادي الكابتن">船长俱乐部</h4>
             <p data-t3="设计与装修 · 埃及|Design &amp; fit-out · Egypt|تصميم وتنفيذ · مصر">设计与装修 · 埃及</p>
           </div>
         </div>
         <div class="sw-item">
-          <span class="sw-n">12</span>
+          <span class="sw-n">13</span>
           <div>
             <h4 data-t3="至尊 KTV|Zhizun KTV|كاراوكي تشي تسون">至尊 KTV</h4>
             <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
           </div>
         </div>
         <div class="sw-item">
-          <span class="sw-n">13</span>
+          <span class="sw-n">14</span>
           <div>
             <h4 data-t3="金色年华 KTV|Golden Age KTV|كاراوكي غولدن إيج">金色年华 KTV</h4>
             <p data-t3="设计与装修 · 开罗|Design &amp; fit-out · Cairo|تصميم وتنفيذ · القاهرة">设计与装修 · 开罗</p>
@@ -690,63 +704,127 @@ html[lang="en"] .sw-head .en,html[lang="ar"] .sw-head .en{display:none}
   <div class="sec-head reveal">
     <div>
       <div class="eyebrow" data-t3="04 — 项目档案|04 — Project Dossier|٠٤ — ملف مشروع">04 — 项目档案</div>
-      <h2 class="sec-title" data-t3="天辰埃及 CFC 设计中心|CNCEC Tianchen — Egypt CFC Design Centre|تيانشن CNCEC — مركز التصميم CFC بمصر">天辰埃及 CFC 设计中心</h2>
+      <h2 class="sec-title" data-t3="项目档案|Project Dossier|ملفات المشاريع">项目档案</h2>
     </div>
-    <p class="sec-lead" data-t3="套内 371.65 m² 的设计中心办公——平面布局与六类空间的效果方案，从入户大厅到独立办公室，逐间给出结构、材质与家具。|A 371.65 m² net design centre — a layout plan plus visuals for six space types, from the arrival hall to private offices, each resolved in structure, material and furniture.|مساحة مكتبية بصافي ٣٧١٫٦٥ م² — مخطط عام وتصورات لستة أنواع من الفراغات، من صالة الدخول إلى المكاتب المستقلة، بتفصيل الإنشاءات والمواد والأثاث.">套内 371.65 m² 的设计中心办公——平面布局与六类空间的效果方案，从入户大厅到独立办公室，逐间给出结构、材质与家具。</p>
+    <p class="sec-lead" data-t3="每个在建项目的方案原件——平面、动线、空间效果与材质说明，按项目归档，可逐项查看。|The scheme behind each commission — plan, circulation, space visuals and material notes, filed project by project.|ملف كل مشروع — المخطط والحركة والتصورات والمواد، بأرشيف لكل مشروع على حدة.">每个在建项目的方案原件——平面、动线、空间效果与材质说明，按项目归档，可逐项查看。</p>
   </div>
 
-  <div class="dos-grid">
-    <div class="dos-info reveal">
-      <dl class="dos-rows">
-        <div class="dos-row"><dt data-t3="客户|Client|العميل">客户</dt><dd data-t3="中化学天辰（CNCEC Tianchen）|CNCEC Tianchen|تيانشن CNCEC">中化学天辰（CNCEC Tianchen）</dd></div>
-        <div class="dos-row"><dt data-t3="业态|Sector|النشاط">业态</dt><dd data-t3="设计中心办公 · 新开罗|Design centre office · New Cairo|مكاتب مركز تصميم · القاهرة الجديدة">设计中心办公 · 新开罗</dd></div>
-        <div class="dos-row"><dt data-t3="套内面积|Net area|المساحة الصافية">套内面积</dt><dd data-t3="371.65 m²|371.65 m²|٣٧١٫٦٥ م²">371.65 m²</dd></div>
-        <div class="dos-row"><dt data-t3="交付内容|Scope|نطاق التسليم">交付内容</dt><dd data-t3="平面布局 · 效果方案 · 施工图|Layout · visuals · working drawings|مخطط عام · تصورات · مخططات تنفيذية">平面布局 · 效果方案 · 施工图</dd></div>
-      </dl>
-      <p class="dos-note" data-t3="本页图片为方案效果表现。方案文件共 8 页，含平面布局、入户大厅、接待区、开放办公区、大会议室、小会议室与独立办公室。|Images here are design visualisations of the scheme. The 8-page proposal covers the layout, arrival hall, reception, open office, main boardroom, small meeting room and private offices.|الصور هنا تصورات تصميمية للعرض. وملف العرض ٨ صفحات يشمل المخطط العام وصالة الدخول والاستقبال والمكتب المفتوح وقاعة الاجتماعات الكبرى والصغرى والمكاتب المستقلة.">本页图片为方案效果表现。方案文件共 8 页，含平面布局、入户大厅、接待区、开放办公区、大会议室、小会议室与独立办公室。</p>
-      <a class="dos-btn" href="assets/docs/tianchen-cfc-scheme.pdf" target="_blank" rel="noopener" data-t3="下载完整方案（PDF · 8 页）|Download full proposal (PDF · 8 pages)|تحميل العرض الكامل (PDF · ٨ صفحات)">下载完整方案（PDF · 8 页）</a>
+  <div class="dos-tabs reveal">
+    <button class="chip active" data-dos="tc" data-t3="天辰 CFC 设计中心|CNCEC Tianchen — CFC|تيانشن CNCEC — CFC">天辰 CFC 设计中心</button>
+    <button class="chip" data-dos="jy" data-t3="敬业集团开罗办公室|Jingye Group — Cairo|جينغيه — مكتب القاهرة">敬业集团开罗办公室</button>
+  </div>
+
+  <div class="dos-panel" data-dos-panel="tc">
+    <div class="dos-head">
+      <h3 data-t3="天辰埃及 CFC 设计中心|CNCEC Tianchen — Egypt CFC Design Centre|تيانشن CNCEC — مركز التصميم CFC بمصر">天辰埃及 CFC 设计中心</h3>
+      <span class="dos-meta" data-t3="套内 371.65 m² · 新开罗 · 方案 8 页|371.65 m² net · New Cairo · 8-page proposal|٣٧١٫٦٥ م² صافي · القاهرة الجديدة · عرض ٨ صفحات">套内 371.65 m² · 新开罗 · 方案 8 页</span>
     </div>
 
-    <figure class="pcard dos-hero reveal">
-      <div class="ph"><img src="assets/tianchen-lobby.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption>
-        <span class="t" data-t3="入户大厅 · 木格栅与石材前台|Arrival hall · timber screens and stone reception|صالة الدخول · مشربيات خشبية واستقبال حجري">入户大厅 · 木格栅与石材前台</span>
-        <span class="c">01</span>
-      </figcaption>
+    <div class="dos-grid">
+      <div class="dos-info">
+        <dl class="dos-rows">
+          <div class="dos-row"><dt data-t3="客户|Client|العميل">客户</dt><dd data-t3="中化学天辰（CNCEC Tianchen）|CNCEC Tianchen|تيانشن CNCEC">中化学天辰（CNCEC Tianchen）</dd></div>
+          <div class="dos-row"><dt data-t3="业态|Sector|النشاط">业态</dt><dd data-t3="设计中心办公 · 新开罗|Design centre office · New Cairo|مكاتب مركز تصميم · القاهرة الجديدة">设计中心办公 · 新开罗</dd></div>
+          <div class="dos-row"><dt data-t3="套内面积|Net area|المساحة الصافية">套内面积</dt><dd data-t3="371.65 m²|371.65 m²|٣٧١٫٦٥ م²">371.65 m²</dd></div>
+          <div class="dos-row"><dt data-t3="交付内容|Scope|نطاق التسليم">交付内容</dt><dd data-t3="平面布局 · 效果方案 · 施工图|Layout · visuals · working drawings|مخطط عام · تصورات · مخططات تنفيذية">平面布局 · 效果方案 · 施工图</dd></div>
+        </dl>
+        <p class="dos-note" data-t3="图片为方案效果表现。方案共 8 页，含平面布局、入户大厅、接待区、开放办公区、大会议室、小会议室与独立办公室。|Images are design visualisations of the scheme. The 8-page proposal covers the layout, arrival hall, reception, open office, main boardroom, small meeting room and private offices.|الصور تصورات تصميمية للعرض. وملف العرض ٨ صفحات يشمل المخطط العام وصالة الدخول والاستقبال والمكتب المفتوح وقاعة الاجتماعات الكبرى والصغرى والمكاتب المستقلة.">图片为方案效果表现。方案共 8 页，含平面布局、入户大厅、接待区、开放办公区、大会议室、小会议室与独立办公室。</p>
+        <a class="dos-btn" href="assets/docs/tianchen-cfc-scheme.pdf" target="_blank" rel="noopener" data-t3="下载完整方案（PDF · 8 页）|Download full proposal (PDF · 8 pages)|تحميل العرض الكامل (PDF · ٨ صفحات)">下载完整方案（PDF · 8 页）</a>
+      </div>
+
+      <figure class="pcard dos-hero">
+        <div class="ph"><img src="assets/tianchen-lobby.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption>
+          <span class="t" data-t3="入户大厅 · 木格栅与石材前台|Arrival hall · timber screens and stone reception|صالة الدخول · مشربيات خشبية واستقبال حجري">入户大厅 · 木格栅与石材前台</span>
+          <span class="c">01</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="dos-gallery">
+      <figure class="pcard">
+        <div class="ph"><img src="assets/tianchen-reception.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="接待区 · 木饰面与竖向格栅|Reception · timber lining and vertical fins|منطقة الاستقبال · تكسية خشبية وشرائح رأسية">接待区 · 木饰面与竖向格栅</span><span class="c">02</span></figcaption>
+      </figure>
+      <figure class="pcard">
+        <div class="ph"><img src="assets/tianchen-open-office.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="开放办公区 · 200.05 m²|Open office · 200.05 m²|المكتب المفتوح · ٢٠٠٫٠٥ م²">开放办公区 · 200.05 m²</span><span class="c">03</span></figcaption>
+      </figure>
+      <figure class="pcard">
+        <div class="ph"><img src="assets/tianchen-open-office-2.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="开放办公区（二）· 玻璃隔断与喷淋|Open office (2) · glazed partitions|المكتب المفتوح (٢) · فواصل زجاجية">开放办公区（二）· 玻璃隔断与喷淋</span><span class="c">04</span></figcaption>
+      </figure>
+      <figure class="pcard">
+        <div class="ph"><img src="assets/tianchen-boardroom.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="大会议室 · 42.02 m²|Main boardroom · 42.02 m²|قاعة الاجتماعات الكبرى · ٤٢٫٠٢ م²">大会议室 · 42.02 m²</span><span class="c">05</span></figcaption>
+      </figure>
+      <figure class="pcard">
+        <div class="ph"><img src="assets/tianchen-small-meeting.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="小会议室 · 24.83 m²|Small meeting room · 24.83 m²|قاعة الاجتماعات الصغرى · ٢٤٫٨٣ م²">小会议室 · 24.83 m²</span><span class="c">06</span></figcaption>
+      </figure>
+      <figure class="pcard">
+        <div class="ph"><img src="assets/tianchen-office.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="独立办公室 · 玻璃隔断|Private office · glazed partition|مكتب مستقل · فاصل زجاجي">独立办公室 · 玻璃隔断</span><span class="c">07</span></figcaption>
+      </figure>
+    </div>
+
+    <figure class="dos-plan">
+      <img src="assets/tianchen-plan.jpg" alt="" loading="lazy">
+      <figcaption data-t3="平面布局 · 套内 371.65 m² · 开间 30017 mm × 进深 17758 mm|Layout plan · 371.65 m² net · 30,017 mm × 17,758 mm|المخطط العام · ٣٧١٫٦٥ م² صافي · ٣٠٠١٧ × ١٧٧٥٨ مم">平面布局 · 套内 371.65 m² · 开间 30017 mm × 进深 17758 mm</figcaption>
     </figure>
   </div>
 
-  <div class="dos-gallery reveal">
-    <figure class="pcard">
-      <div class="ph"><img src="assets/tianchen-reception.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-t3="接待区 · 木饰面与竖向格栅|Reception · timber lining and vertical fins|منطقة الاستقبال · تكسية خشبية وشرائح رأسية">接待区 · 木饰面与竖向格栅</span><span class="c">02</span></figcaption>
-    </figure>
-    <figure class="pcard">
-      <div class="ph"><img src="assets/tianchen-open-office.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-t3="开放办公区 · 200.05 m²|Open office · 200.05 m²|المكتب المفتوح · ٢٠٠٫٠٥ م²">开放办公区 · 200.05 m²</span><span class="c">03</span></figcaption>
-    </figure>
-    <figure class="pcard">
-      <div class="ph"><img src="assets/tianchen-open-office-2.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-t3="开放办公区（二）· 玻璃隔断与喷淋|Open office (2) · glazed partitions|المكتب المفتوح (٢) · فواصل زجاجية">开放办公区（二）· 玻璃隔断与喷淋</span><span class="c">04</span></figcaption>
-    </figure>
-    <figure class="pcard">
-      <div class="ph"><img src="assets/tianchen-boardroom.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-t3="大会议室 · 42.02 m²|Main boardroom · 42.02 m²|قاعة الاجتماعات الكبرى · ٤٢٫٠٢ م²">大会议室 · 42.02 m²</span><span class="c">05</span></figcaption>
-    </figure>
-    <figure class="pcard">
-      <div class="ph"><img src="assets/tianchen-small-meeting.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-t3="小会议室 · 24.83 m²|Small meeting room · 24.83 m²|قاعة الاجتماعات الصغرى · ٢٤٫٨٣ م²">小会议室 · 24.83 m²</span><span class="c">06</span></figcaption>
-    </figure>
-    <figure class="pcard">
-      <div class="ph"><img src="assets/tianchen-office.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
-      <figcaption><span class="t" data-t3="独立办公室 · 玻璃隔断|Private office · glazed partition|مكتب مستقل · فاصل زجاجي">独立办公室 · 玻璃隔断</span><span class="c">07</span></figcaption>
+  <div class="dos-panel" data-dos-panel="jy" hidden>
+    <div class="dos-head">
+      <h3 data-t3="湖北敬业集团 · 开罗办公室|Hubei Jingye Group — Cairo Office|هوبي جينغيه — مكتب القاهرة">湖北敬业集团 · 开罗办公室</h3>
+      <span class="dos-meta" data-t3="品牌展厅 + 办公 · 开罗 · 方案 13 页|Brand showroom + workplace · Cairo · 13-page proposal|صالة عرض ومكاتب · القاهرة · عرض ١٣ صفحة">品牌展厅 + 办公 · 开罗 · 方案 13 页</span>
+    </div>
+
+    <div class="dos-grid">
+      <div class="dos-info">
+        <dl class="dos-rows">
+          <div class="dos-row"><dt data-t3="客户|Client|العميل">客户</dt><dd data-t3="湖北敬业集团（Jingye Group）|Hubei Jingye Group|مجموعة هوبي جينغيه">湖北敬业集团（Jingye Group）</dd></div>
+          <div class="dos-row"><dt data-t3="业态|Sector|النشاط">业态</dt><dd data-t3="品牌展厅 · 商务洽谈 · 办公 · 开罗|Brand showroom · meeting · workplace · Cairo|صالة عرض · اجتماعات · مكاتب · القاهرة">品牌展厅 · 商务洽谈 · 办公 · 开罗</dd></div>
+          <div class="dos-row"><dt data-t3="开间 × 进深|Width × depth|العرض × العمق">开间 × 进深</dt><dd>9078 × 10346 mm</dd></div>
+          <div class="dos-row"><dt data-t3="交付内容|Scope|نطاق التسليم">交付内容</dt><dd data-t3="平面与动线 · 空间方案 · 效果图|Layout &amp; circulation · scheme · visuals|مخطط وحركة · تصميم · تصورات">平面与动线 · 空间方案 · 效果图</dd></div>
+        </dl>
+        <p class="dos-note" data-t3="方案共 13 页，含项目定位、总平面与动线、五类空间（数智展厅、全球布局、会议洽谈、经理室、后勤配套）与材质灯光说明。图片为方案效果表现。|The 13-page proposal covers positioning, master plan and circulation, five space types — digital showroom, global layout, meeting, executive office, pantry — plus materials and lighting. Images are design visualisations.|العرض ١٣ صفحة يشمل التوجه والمخطط العام والحركة وخمسة أنواع من الفراغات — صالة العرض الرقمية والانتشار العالمي والاجتماعات ومكتب المدير والخدمات — إضافة إلى المواد والإضاءة. الصور تصورات تصميمية.">方案共 13 页，含项目定位、总平面与动线、五类空间（数智展厅、全球布局、会议洽谈、经理室、后勤配套）与材质灯光说明。图片为方案效果表现。</p>
+        <a class="dos-btn" href="assets/docs/jingye-cairo-office-scheme.pptx" target="_blank" rel="noopener" data-t3="下载完整方案（PPTX · 13 页 · 21 MB）|Download full proposal (PPTX · 13 pages · 21 MB)|تحميل العرض الكامل (PPTX · ١٣ صفحة · ٢١ م.ب)">下载完整方案（PPTX · 13 页 · 21 MB）</a>
+      </div>
+
+      <figure class="pcard dos-hero">
+        <div class="ph"><img src="assets/jingye-showroom.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption>
+          <span class="t" data-t3="数智展厅 · U 型展台与数据大屏|Digital showroom · U-shaped display and data wall|صالة عرض رقمية · منصة U وشاشة بيانات">数智展厅 · U 型展台与数据大屏</span>
+          <span class="c">01</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="dos-gallery two">
+      <figure class="pcard">
+        <div class="ph"><img src="assets/jingye-global.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="全球布局区 · 发光世界地图与开放工位|Global layout · backlit world map and open desks|الانتشار العالمي · خريطة مضيئة ومكاتب مفتوحة">全球布局区 · 发光世界地图与开放工位</span><span class="c">02</span></figcaption>
+      </figure>
+      <figure class="pcard">
+        <div class="ph"><img src="assets/jingye-meeting.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="会议洽谈区 · 超白玻璃无框隔断，10 座|Meeting room · frameless ultra-clear glass, 10 seats|غرفة الاجتماعات · زجاج فائق الشفافية، ١٠ مقاعد">会议洽谈区 · 超白玻璃无框隔断，10 座</span><span class="c">03</span></figcaption>
+      </figure>
+      <figure class="pcard">
+        <div class="ph"><img src="assets/jingye-manager.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="经理室 · 大班台、整面书柜与文化挂画|Executive office · desk, full-height shelving and brand art|مكتب المدير · مكتب تنفيذي ورفوف وجدار ثقافي">经理室 · 大班台、整面书柜与文化挂画</span><span class="c">04</span></figcaption>
+      </figure>
+      <figure class="pcard">
+        <div class="ph"><img src="assets/jingye-pantry.jpg" alt="" loading="lazy"><span class="view">＋</span></div>
+        <figcaption><span class="t" data-t3="后勤配套 · 木饰面茶水吧台|Pantry · timber-lined coffee bar|منطقة الخدمات · بار قهوة بتكسية خشبية">后勤配套 · 木饰面茶水吧台</span><span class="c">05</span></figcaption>
+      </figure>
+    </div>
+
+    <figure class="dos-plan">
+      <img src="assets/jingye-plan.jpg" alt="" loading="lazy">
+      <figcaption data-t3="总平面 · 开间 9078 mm × 进深 10346 mm · 前区动（展厅+开放办公）、后区静（经理室+会议室+后勤）|Master plan · 9,078 mm × 10,346 mm · active front zone (showroom + open office), quiet rear zone (executive office, meeting room, pantry)|المخطط العام · ٩٠٧٨ × ١٠٣٤٦ مم · منطقة أمامية نشطة (صالة العرض والمكتب المفتوح) ومنطقة خلفية هادئة (مكتب المدير والاجتماعات والخدمات)">总平面 · 开间 9078 mm × 进深 10346 mm · 前区动（展厅+开放办公）、后区静（经理室+会议室+后勤）</figcaption>
     </figure>
   </div>
-
-  <figure class="dos-plan reveal">
-    <img src="assets/tianchen-plan.jpg" alt="" loading="lazy">
-    <figcaption data-t3="平面布局 · 套内 371.65 m² · 开间 30017 mm × 进深 17758 mm|Layout plan · 371.65 m² net · 30,017 mm × 17,758 mm|المخطط العام · ٣٧١٫٦٥ م² صافي · ٣٠٠١٧ × ١٧٧٥٨ مم">平面布局 · 套内 371.65 m² · 开间 30017 mm × 进深 17758 mm</figcaption>
-  </figure>
 </section>
 
 <!-- ============ CRAFT ============ -->
@@ -960,7 +1038,7 @@ const T = {
     "svc.5t":"物资供应与设备租赁","svc.5d":"建材、家具与设备的集中采购与供应；施工机械设备租赁（不含融资租赁）。",
     "svc.6t":"出口与转口贸易","svc.6d":"依托中国供应链，向埃及及周边市场出口建材、家具与工具，并独立核算。",
     "proj.eyebrow":"03 — 代表作","proj.title":"代表作",
-    "proj.lead":"从央企总部到连锁餐饮——办公、零售、餐饮与文旅共十三个已承接项目，设计、工厂与现场一体交付。",
+    "proj.lead":"从央企总部到连锁餐饮——办公、零售、餐饮与文旅共十四个已承接项目，设计、工厂与现场一体交付。",
     "proj.all":"全部","proj.corp":"企业办公","proj.fnb":"餐饮零售","proj.hosp":"文旅娱乐",
     "p.1t":"企业总部办公区","p.1c":"办公 · 新开罗",
     "p.2t":"董事会议室","p.2c":"办公 · 新开罗",
@@ -1031,7 +1109,7 @@ const T = {
     "svc.5t":"Supply & Equipment Rental","svc.5d":"Centralised procurement and supply of materials, furniture and equipment; rental of construction machinery (excluding financial leasing).",
     "svc.6t":"Export & Re-export Trade","svc.6d":"Building materials, furniture and tools exported to Egypt and neighbouring markets, with independent financial accounting.",
     "proj.eyebrow":"03 — Selected Works","proj.title":"Selected Works",
-    "proj.lead":"From SOE headquarters to chain restaurants — thirteen delivered projects across workplace, retail, F&B and hospitality, built by one team across design, factory and site.",
+    "proj.lead":"From SOE headquarters to chain restaurants — fourteen delivered projects across workplace, retail, F&B and hospitality, built by one team across design, factory and site.",
     "proj.all":"All","proj.corp":"Corporate Office","proj.fnb":"F&B · Retail","proj.hosp":"Hospitality · Leisure",
     "p.1t":"Corporate Workspace","p.1c":"Workplace · New Cairo",
     "p.2t":"Boardroom","p.2c":"Workplace · New Cairo",
@@ -1102,7 +1180,7 @@ const T = {
     "svc.5t":"التوريدات وتأجير المعدات","svc.5d":"توريد مواد البناء والأثاث والمعدات مركزيًا، وتأجير معدات وآلات الإنشاء (فيما عدا التأجير التمويلي).",
     "svc.6t":"التصدير والتجارة الخارجية","svc.6d":"تصدير مواد البناء والأثاث والعدد إلى مصر والأسواق المجاورة مع حسابات مالية مستقلة.",
     "proj.eyebrow":"٠٣ — أعمال مختارة","proj.title":"أعمال مختارة",
-    "proj.lead":"من مقار الشركات الكبرى إلى سلاسل المطاعم — ثلاثة عشر مشروعًا منفذًا في المكاتب والتجزئة والمطاعم والضيافة، بفريق واحد للتصميم والمصنع والموقع.",
+    "proj.lead":"من مقار الشركات الكبرى إلى سلاسل المطاعم — أربعة عشر مشروعًا منفذًا في المكاتب والتجزئة والمطاعم والضيافة، بفريق واحد للتصميم والمصنع والموقع.",
     "proj.all":"الكل","proj.corp":"مكاتب الشركات","proj.fnb":"مطاعم وتجزئة","proj.hosp":"ضيافة وترفيه",
     "p.1t":"مساحة عمل المقر","p.1c":"مكاتب · القاهرة الجديدة",
     "p.2t":"قاعة مجلس الإدارة","p.2c":"مكاتب · القاهرة الجديدة",
@@ -1220,8 +1298,8 @@ const revObs = new IntersectionObserver((entries, obs)=>{
 document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
 
 /* ================= selected works filter ================= */
-const chips = [...document.querySelectorAll('.chip')];
-const groups = [...document.querySelectorAll('.sw-group')];
+const chips = [...document.querySelectorAll('#projects .chip')];
+const groups = [...document.querySelectorAll('#projects .sw-group')];
 chips.forEach(chip=>{
   chip.addEventListener('click', ()=>{
     chips.forEach(c=>c.classList.toggle('active', c === chip));
@@ -1229,6 +1307,17 @@ chips.forEach(chip=>{
     groups.forEach(g=>{
       g.style.display = (f === 'all' || g.dataset.cat === f) ? '' : 'none';
     });
+  });
+});
+
+/* ================= dossier tabs ================= */
+const dosBtns = [...document.querySelectorAll('[data-dos]')];
+const dosPanels = [...document.querySelectorAll('[data-dos-panel]')];
+dosBtns.forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    dosBtns.forEach(b=>b.classList.toggle('active', b === btn));
+    const k = btn.dataset.dos;
+    dosPanels.forEach(p=>{ p.hidden = p.dataset.dosPanel !== k; });
   });
 });
 
