@@ -274,6 +274,8 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
 .foot-col h4{font-size:10.5px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase;margin-bottom:16px}
 .foot-col a,.foot-col p{display:block;font-size:12.5px;color:rgba(244,241,234,.55);margin-bottom:9px;line-height:1.8}
 .foot-col a:hover{color:var(--gold-l)}
+.foot-col a.foot-ext{margin-top:14px;color:var(--gold);letter-spacing:.06em}
+.foot-col a.foot-ext:hover{color:var(--gold-l)}
 .foot-bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-top:22px;font-size:10.5px;letter-spacing:.1em;color:rgba(244,241,234,.32)}
 
 /* ============ lightbox ============ */
@@ -654,6 +656,10 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
           <span id="c-mail">Dynastydbd@gmail.com</span>
         </a>
+        <a class="cline" href="https://dynastygroup-egypt.github.io/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9S14.5 18.3 12 21c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+          <span data-i18n="contact.founder">创始人主页 · 洪杰</span>
+        </a>
         <div class="cline">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
           <span data-i18n="contact.hours">工作时间：周日至周四 09:00–18:00（开罗时间）</span>
@@ -693,6 +699,7 @@ blockquote{margin:30px 0;padding-inline-start:22px;border-inline-start:2px solid
       <a href="#projects" data-i18n="nav.projects">案例</a>
       <a href="#craft" data-i18n="nav.craft">工艺</a>
       <a href="#credentials" data-i18n="nav.credentials">资质</a>
+      <a class="foot-ext" href="https://dynastygroup-egypt.github.io/" target="_blank" rel="noopener" data-i18n="foot.studio">设计师主页 ↗</a>
     </div>
     <div class="foot-col">
       <h4 data-i18n="foot.reg">登记信息</h4>
@@ -792,10 +799,11 @@ const T = {
     "contact.hq":"总部 · 马阿迪","contact.hqaddr":"1000 号街，阿迈勒延伸段，马阿迪，开罗",
     "contact.br":"分支机构 · 新开罗","contact.braddr":"第一聚居区（Al-Tagamoa Al-Awal），新开罗",
     "contact.hours":"工作时间：周日至周四 09:00–18:00（开罗时间）",
+    "contact.founder":"创始人主页 · 洪杰",
     "contact.formtitle":"项目询价","contact.formhint":"填写后将以邮件形式发送给我们。",
     "form.name":"姓名","form.company":"公司 / 项目","form.phone":"电话 / WhatsApp","form.msg":"项目简述","form.send":"发送询价",
     "foot.tag":"室内设计 · 精装施工 · 定制家具 · 总承包 · 项目管理 · 出口贸易",
-    "foot.links":"导航","foot.reg":"登记信息","foot.addr":"1000 Amal Extension St., Maadi, Cairo","foot.rights":"保留所有权利。",
+    "foot.links":"导航","foot.studio":"设计师主页 ↗","foot.reg":"登记信息","foot.addr":"1000 Amal Extension St., Maadi, Cairo","foot.rights":"保留所有权利。",
     "misc.tbd":"联系方式待补充"
   },
   en: {
@@ -862,10 +870,11 @@ const T = {
     "contact.hq":"Head office · Maadi","contact.hqaddr":"1000 Amal Extension St., Maadi, Cairo",
     "contact.br":"Branch · New Cairo","contact.braddr":"Al-Tagamoa Al-Awal, New Cairo",
     "contact.hours":"Working hours: Sunday–Thursday 09:00–18:00 (Cairo time)",
+    "contact.founder":"Founder's page · Hong Jie",
     "contact.formtitle":"Project enquiry","contact.formhint":"Submitting opens your email client with the details filled in.",
     "form.name":"Name","form.company":"Company / project","form.phone":"Phone / WhatsApp","form.msg":"Project brief","form.send":"Send enquiry",
     "foot.tag":"Interior design · Fit-out · Custom furniture · Contracting · Project management · Export",
-    "foot.links":"Navigate","foot.reg":"Registration","foot.addr":"1000 Amal Extension St., Maadi, Cairo","foot.rights":"All rights reserved.",
+    "foot.links":"Navigate","foot.studio":"Founder's studio ↗","foot.reg":"Registration","foot.addr":"1000 Amal Extension St., Maadi, Cairo","foot.rights":"All rights reserved.",
     "misc.tbd":"contact details to be added"
   },
   ar: {
@@ -932,10 +941,11 @@ const T = {
     "contact.hq":"المقر الرئيسي · المعادي","contact.hqaddr":"١٠٠٠ ش امتداد الأمل — المعادي — القاهرة",
     "contact.br":"الفرع · القاهرة الجديدة","contact.braddr":"التجمع الأول — القاهرة الجديدة",
     "contact.hours":"ساعات العمل: الأحد – الخميس ٠٩:٠٠–١٨:٠٠ (توقيت القاهرة)",
+    "contact.founder":"صفحة المؤسس · هونغ جيه",
     "contact.formtitle":"طلب عرض سعر","contact.formhint":"سيتم فتح برنامج البريد لإرسال التفاصيل.",
     "form.name":"الاسم","form.company":"الشركة / المشروع","form.phone":"هاتف / واتساب","form.msg":"وصف المشروع","form.send":"إرسال",
     "foot.tag":"تصميم داخلي · تنفيذ متكامل · أثاث حسب الطلب · مقاولات · إدارة مشروعات · تصدير",
-    "foot.links":"تنقل","foot.reg":"بيانات التسجيل","foot.addr":"١٠٠٠ ش امتداد الأمل — المعادي — القاهرة","foot.rights":"جميع الحقوق محفوظة.",
+    "foot.links":"تنقل","foot.studio":"صفحة المصمم ↗","foot.reg":"بيانات التسجيل","foot.addr":"١٠٠٠ ش امتداد الأمل — المعادي — القاهرة","foot.rights":"جميع الحقوق محفوظة.",
     "misc.tbd":"سيتم إضافة بيانات التواصل"
   }
 };
